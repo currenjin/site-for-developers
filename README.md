@@ -295,6 +295,7 @@
     - [Ant Design](https://ant.design/) - 웹, 앱 디자인을 위한 React UI 프레임워크
     - [Storybook <sub>EN,F,O</sub>](https://storybook.js.org/) - UI 컴포넌트를 체계적이고 효율적으로 구축할 수 있는 UI 컴포넌트 개발 도구로, UI 컴포넌트 라이브러리의 문서화 또는 디자인 시스템을 개발하기 위한 플랫폼 등으로 활용
     - [qodesign-free <sub>EN,F,O</sub>](https://github.com/teodoravadani/qodesign-free) - Tailwind CSS와 Motion으로 만든 MIT 라이선스 React 애니메이션 컴포넌트(Toast Stack, Pricing Switch, Upload Dropzone, Day/Night Toggle)와 대시보드(Orbit, Ledger). shadcn CLI로 설치하거나 단일 HTML 파일로 사용
+    - [Animation Handbook <sub>EN,F,O</sub>](https://matinmonshizadeh.github.io/animation-handbook/) - 웹 애니메이션 176종을 모은 MIT 라이선스 학습 레퍼런스(순수 HTML·CSS·JavaScript, 프레임워크 없음). 애니메이션마다 이름, 라이브 데모와 설정, 동작 원리 보기(See inside)·비교(Compare), 모션 감소 버전, AI 코딩 도구에 붙여 넣을 프롬프트를 제공
 
   - <span id="programming-language">Programming Language</span>
     - [Kotlin Docs](https://kotlinlang.org/docs/home.html) - 코틀린 공식 문서
