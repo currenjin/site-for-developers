@@ -254,6 +254,7 @@
     - [AutoGen <sub>F, O</sub>](https://microsoft.github.io/autogen) - Microsoft의 멀티 에이전트 대화 프레임워크
     - [n8n <sub>F, $</sub>](https://n8n.io) - 소스가 공개된 워크플로우 자동화 도구. Sustainable Use License의 사용 제한이 있는 셀프호스팅과 유료 Cloud를 제공하며 OSI 오픈소스와 구분
     - [Vercel AI SDK <sub>F, O</sub>](https://sdk.vercel.ai) - Next.js 등 웹 앱에 AI 기능을 빠르게 통합하는 SDK
+    - [TheoremOS <sub>EN, F, O</sub>](https://theoremos.top/en/) - Lean 4 증명 에이전트의 탐색 전략을 바꿔도 같은 검증 기준으로 증명 후보를 확인할 수 있는 웹 작업대와 Linux CLI. 브라우저 실습과 CLI 재현 예제는 계정·API 키 없이 무료. 호스팅 작업대는 승인된 이메일과 Responses API 호환 키가 필요하며 실제 모델 호출에는 제공사 비용이 발생할 수 있음. 제작자 기여.
 
   - <span id="ai-local-tools">로컬 AI 도구</span>
     - [Ollama <sub>F, O</sub>](https://ollama.ai/) - 로컬 환경에서 다양한 오픈소스 AI 모델을 쉽게 실행할 수 있는 도구
