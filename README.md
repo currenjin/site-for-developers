@@ -647,6 +647,7 @@
     - [Regex Tester <sub>EN, F</sub>](https://bestlatestapps.com/tools/regex-tester/) - JavaScript 정규식을 텍스트에 바로 적용해 보는 브라우저 도구. 일치 항목 강조, 캡처·이름 있는 그룹 표, 치환 미리보기 제공. 계정 없이 무료이며 사이트에 광고가 표시됨. 제작자 기여
 
   - <span id="design-tool">Design</span>
+    - [XShots <sub>EN, $</sub>](https://selfark.com/xshots/) - macOS 14+에서 App Store·Google Play·Microsoft Store용 스크린샷 세트를 디자인·현지화하고 PNG/JPEG로 일괄 내보내는 앱. 자동 번역은 macOS 15+, 3일 체험 후 유료(미국 스토어 $0.99/7일 비갱신 또는 $19.99 평생). 프로젝트는 로컬 저장, 자체 계정 불필요. 제작자 기여
     - [Figma <sub>$</sub>](https://figma.com) - UI/UX 디자인 및 프로토타이핑 도구
     - [Draw.io](https://app.diagrams.net) - 다이어그램 작성 도구
     - [Canva](https://www.canva.com/ko_kr) - 무료 디자인 툴
