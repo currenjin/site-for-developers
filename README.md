@@ -247,6 +247,7 @@
     - [GetYouTubeTranscript API <sub>EN, $</sub>](https://getyoutubetranscript.com/docs) - YouTube 영상 자막(타임스탬프 선택)·자막 언어 목록·영상/채널 검색·채널/재생목록 영상 목록을 가져오는 REST API와 원격 MCP 서버. RAG·에이전트에 YouTube 내용을 넣을 때 사용. 계정 필요(API 키 또는 MCP OAuth 로그인), 가입 시 100 크레딧 제공 후 유료, 영상에 자막이 없으면 결과 없음
     - [Wiro AI <sub>EN, $</sub>](https://wiro.ai) - 이미지·영상·오디오·3D·LLM 모델을 API 키 하나로 호출하는 AI 모델 API 플랫폼. 앱에 생성형 AI 기능을 넣거나 여러 모델을 워크플로우로 이어 실행할 때 사용. OpenAI 호환 LLM 게이트웨이와 원격 MCP 서버도 제공. 계정과 API 키가 필요하며 실행한 만큼 선불 크레딧에서 차감되고, 모델별 가격은 공개 가격 페이지에서 확인. 입력은 Wiro AI로 전송되며 제3자 모델 사용 시 해당 제공사에 전달될 수 있음. 제작자 기여.
     - [AssetFeed <sub>EN, F, $</sub>](https://assetfeed.com/models) - 텍스트 임베딩·리랭킹 모델, OCR 모델, 영어 AI 작성 텍스트 탐지기를 API 키 하나로 호출하는 REST API. 임베딩은 OpenAI 호환 형식. 탐지는 영어 50단어 이상만 지원하며 결과는 추정치. 계정과 API 키 필요, 무료 계정은 월 100 크레딧. 제작자 기여.
+    - [Jev Agent <sub>EN, F, $</sub>](https://jev-agent.com/api-access) - 개발자가 선택·점수·비교 판단을 앱에 넣는 호스팅 REST API·원격 MCP 서비스. 계정과 이 사이트 전용 API 키 필요. 매월 5크레딧 무료 제공, 추가 크레딧은 일회성 구매. 요청은 입력 1,000토큰 단위로 올림 과금(최소 1크레딧). 폐쇄형 제3자 서비스이며 TypeSafe와 무관함. 제작자 기여.
 
   - <span id="ai-agent">에이전트 & 프레임워크</span>
     - [LangChain <sub>F, O</sub>](https://www.langchain.com) - LLM 애플리케이션 개발 프레임워크
