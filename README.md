@@ -266,6 +266,7 @@
     - [GPT4All <sub>F, O</sub>](https://gpt4all.io/) - 로컬 환경에서 실행되는 오픈소스 대화형 AI 생태계로, 개인정보 보호에 중점을 둠
     - [PrivateGPT <sub>F, O</sub>](https://github.com/imartinez/privateGPT) - 로컬 환경에서 문서와 상호작용할 수 있는 프라이버시 중심의 AI 솔루션
     - [NoctHost LLM 메모리 계산기 <sub>EN, F</sub>](https://nocthost.com/tools/llm-memory-calculator) - Ollama 모델을 실행하기 전에 양자화 방식과 컨텍스트 길이에 따라 필요한 VRAM·RAM을 계산하는 브라우저 도구. 가중치와 KV 캐시를 나눠 보여주고 `ollama run` 명령을 제공함. 계정 불필요, 입력값은 서버로 전송되지 않음. 결과 아래에 NoctHost 클라우드 서버 가격이 함께 표시됨. 제작자 기여.
+    - [quantized.uk VRAM 계산기 <sub>EN, F</sub>](https://quantized.uk/tools/vram-calc/) - 로컬 LLM을 실행하기 전에 공개된 GGUF 파일 크기, 하이브리드 어텐션·슬라이딩 윈도우 KV 캐시(f16, q8_0, q4_0), MoE 전문가 오프로드, 멀티 GPU 분할을 반영해 VRAM을 추정하고 4K~128K 컨텍스트별 변화를 보여주는 브라우저 도구. 계정 불필요. 영어·중국어(간체) UI, 제작자 기여.
 
   - <span id="agent-management">코딩 에이전트 관리 도구</span>
     - [YYLO <sub>EN, F, O</sub>](https://www.yylo.dev) - 코딩 에이전트를 명령줄에서 조율하고 작업별 브랜치·워크트리와 머지 큐를 관리하는 도구
