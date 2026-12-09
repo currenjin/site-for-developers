@@ -426,6 +426,7 @@
     - [테크곳간 <sub>KR</sub>](https://www.techgotgan.co.kr/?utm_source=site_for_developers&utm_medium=resource_list&utm_campaign=developer_discovery_2026w44) - 여러 회사의 기술 블로그 글을 검색하고 주제·블로그별로 다시 찾는 공개 아카이브. 검색하다 탭만 수확하는 일을 줄여줍니다
     - [요즘IT <sub>KR</sub>](https://yozm.wishket.com/magazine/list/develop/) - 개발 관련 실무 경험과 기술 콘텐츠
     - [GeekNews <sub>KR</sub>](https://news.hada.io/) - 개발 뉴스, 기술 관련 새소식, 스타트업 정보와 노하우, 세상의 재미난 것들을 좋아하는 사람들을 위한 뉴스 사이트. 이메일 뉴스레터/트위터/슬랙 봇으로 구독 가능
+    - [Hacker News <sub>EN, F</sub>](https://news.ycombinator.com/) - Y Combinator가 운영하는 기술·스타트업 링크 공유와 토론 사이트. 사용자 투표로 정렬된 글과 댓글 토론, 질문용 Ask HN과 직접 만든 프로젝트를 소개하는 Show HN을 제공. 열람은 계정 없이 가능하고 글·댓글 작성과 투표는 무료 가입이 필요함. 키 없이 쓰는 읽기 전용 공식 [API](https://github.com/HackerNews/API) 제공
 
   - <span id="study">학습</span>
     - [Opentutorials <sub>KR</sub>](https://opentutorials.org) - 생활코딩 등 프로그래밍 입문 학습 콘텐츠를 공유하는 플랫폼
