@@ -1,5 +1,7 @@
 # 🌎💎 개발자들의 첫 번째 북마크
 
+[웹에서 검색하기 ↗](https://currenjin.github.io/site-for-developers/) · 목록 수정은 이 README에서 합니다. [웹 빌드·배포 안내](docs/website.md)
+
 <p align="center">
   <img src="resources/icons/header_base/576x157/header_base.svg" alt="Site for Developers">
 </p>
@@ -57,6 +59,8 @@
 `F, $`는 무료 기능과 유료 기능이 함께 있음을 뜻합니다. 라벨 미기재는 미검증이며 무료를 뜻하지 않습니다. 무료 소프트웨어라도 외부 모델/API·호스팅 비용은 별도일 수 있습니다. 가격·사용 한도·라이선스는 변경될 수 있으므로 공식 페이지에서 다시 확인해주세요.
 
 추천은 편집자의 선택이며 이용량 순위나 필수 도구 목록이 아닙니다. 기본 항목은 가장 적합한 카테고리 한 곳에 두고, 추천에서의 재노출은 허용합니다. 다른 카테고리에서는 내부 링크로 안내합니다. 제작자의 기여와 개인 블로그에도 같은 선정 기준을 적용하며 규모·인지도만으로 배제하지 않습니다.
+
+목록에 등록되었다고 직접 사용이나 품질이 보증되지는 않습니다. 추천은 선택 이유와 제한을 설명하며, **문서 확인**과 **직접 사용**을 구분합니다. [추천별 확인 기록](docs/reviews/recommendations.md)에서 확인일·출처·범위·미확인 사항을 볼 수 있고, 90일이 지난 기록은 재검토 대상으로 보고합니다.
 
 제3자 AI 게이트웨이·온라인 도구에는 API 키, 코드, 개인정보를 입력하기 전에 운영 주체, 키의 종류, 저장·전송·보존 정책과 이용 약관을 확인하세요. 로컬 앱이라는 이유만으로 로컬 모델 실행이나 오프라인 처리를 보장하지 않습니다. 실험적·전문 도구는 자신의 환경에서 검증 후 사용하세요.
 
@@ -173,14 +177,14 @@
 ## 링크
 
 - <span id="recommend">추천</span>
-  - [IT Tools <sub>EN</sub>](https://it-tools.tech) - 개발자를 위한 온라인 유틸리티 모음
-  - [Free for Developers <sub>EN</sub>](https://free-for.dev) - 개발자를 위한 무료 서비스 큐레이션
-  - [Stack Overflow <sub>EN</sub>](https://stackoverflow.com) - 프로그래밍 질문과 답변을 공유하는 커뮤니티
-  - [ChatGPT <sub>F, $</sub>](https://chatgpt.com) - AI 기반 프로그래밍 도우미 및 코드 생성
-  - [Claude <sub>F, $</sub>](https://claude.ai) - 문서 분석과 코딩 질문에 활용할 수 있는 대화형 AI
-  - [Gemini <sub>F</sub>](https://gemini.google.com/app?hl=ko) - Google의 대화형 AI로 Google 서비스와 통합
-  - [Cursor <sub>F, $</sub>](https://cursor.com) - AI 기반 코드 에디터
-  - [Roadmap.sh <sub>EN, O</sub>](https://roadmap.sh) - 개발자 성장을 위한 커뮤니티 기반 로드맵
+  - [IT Tools <sub>EN</sub>](https://it-tools.tech) - 인코딩·변환 등 작은 개발 작업을 한곳에서 찾을 때 추천. 자체 호스팅 안내가 있으나 개별 도구의 실행·데이터 전송은 미검증 (문서 확인: 2026-11-06)
+  - [Free for Developers <sub>EN</sub>](https://free-for.dev) - 인프라 무료 플랜 후보를 분야별로 비교할 때 추천. 개별 서비스의 현재 가격·한도는 공식 가격표에서 재확인 필요 (문서 확인: 2026-11-06)
+  - [Stack Overflow <sub>EN</sub>](https://stackoverflow.com) - 구체적인 오류와 재현 가능한 코드 문제의 기존 답변을 찾을 때 추천. 답변 작성 시점과 사용 버전 확인 필요 (문서 확인: 2026-11-06)
+  - [ChatGPT <sub>F, $</sub>](https://chatgpt.com) - 코딩 질문과 설명 초안을 대화로 탐색할 때 사용할 후보. 생성 코드의 정확도·실행·보안은 직접 검증 필요 (문서 확인: 2026-11-06, 응답 품질 미시험)
+  - [Claude <sub>F, $</sub>](https://claude.ai) - 문서·코드 파일을 바탕으로 질문하고 검토할 때 사용할 후보. 기밀 자료 업로드 전 데이터 정책 확인 필요 (문서 확인: 2026-11-06, 응답 품질 미시험)
+  - [Gemini <sub>F</sub>](https://gemini.google.com/app?hl=ko) - Google 서비스와 연결하는 대화형 작업을 검토할 때 사용할 후보. 연결 앱의 데이터 처리·권한 확인 필요 (문서 확인: 2026-11-06, 연동·응답 품질 미시험)
+  - [Cursor <sub>F, $</sub>](https://cursor.com) - 편집기에서 저장소 이해와 변경 검토를 함께 수행할 도구의 후보. 적용 전 권한·diff·테스트 확인 필요 (문서 확인: 2026-11-06, 설치·에이전트 실행 미시험)
+  - [Roadmap.sh <sub>EN, O</sub>](https://roadmap.sh) - 학습 주제를 나누고 선행 지식을 찾는 출발점으로 추천. 모든 노드가 필수는 아니며 학습 성과는 미검증 (문서 확인: 2026-11-06)
 
 - <span id="ai">AI 🤖</span>
 
@@ -201,11 +205,14 @@
     - [Amazon Q Developer (구 CodeWhisperer) <sub>F, $</sub>](https://aws.amazon.com/q/developer/) - AWS의 AI 개발 보조 도구. IDE 플러그인 지원은 2027-04-30 종료 예정이므로 공식 지원 공지 확인
     - [Qodo <sub>F, $</sub>](https://www.qodo.ai) - AI 기반 코드 품질 및 테스트 자동화 도구
     - [Agent QA <sub>EN, F</sub>](https://github.com/vostride/agent-qa) - 자연어 기반 웹·모바일 테스트 도구. FSL-1.1-ALv2의 허용된 사용은 소프트웨어 비용이 없으나 외부 모델·브라우저·기기 서비스 비용은 별도
+    - [Archcore <sub>EN, F, O</sub>](https://github.com/archcore-ai/archcore) - 스펙, 아키텍처, 결정(ADR), 규칙, 계획을 저장소의 `.archcore/`에 Git으로 관리하고 CLI·MCP 서버·플러그인으로 AI 코딩 에이전트에 프로젝트 컨텍스트를 제공. CLI는 끌 수 없는 자동 업데이트를 하며(쓰기 권한이 없는 경로에 설치하면 멈춤), 설치·업데이트 통계를 전송(`DO_NOT_TRACK=1`로 해제)
+    - [AI-Driven Dev <sub>EN, F, O</sub>](https://github.com/ai-driven-dev/framework) - Claude Code, Cursor, Codex 등에서 스펙 작성부터 계획·구현·리뷰·드래프트 PR까지의 개발 흐름을 표준화하는 MIT 프레임워크. 설치되는 구성은 도구마다 다르며, 각 도구의 계정과 모델 비용은 별도.
 
   - <span id="ai-design-tools">디자인 도구</span>
     - [Canva AI <sub>F, $</sub>](https://www.canva.com/ai-image-generator/) - AI 이미지 생성 및 디자인 도구
     - [Figma AI <sub>$</sub>](https://www.figma.com/ai/) - Figma의 AI 기반 디자인 도구
     - [Galileo AI <sub>$</sub>](https://www.usegalileo.ai) - 텍스트 입력을 활용한 UI 디자인 생성 도구
+    - [Kite <sub>EN, F, $</sub>](https://kite.new) - Claude·ChatGPT·Cursor·Codex 같은 AI 에이전트가 원격 MCP 서버로 팀과 같은 파일에 편집 가능한 레이어(프레임, 텍스트, 컴포넌트, 오토 레이아웃)를 그리는 디자인 도구. 프레임을 HTML·React·Tailwind로 복사 가능. 계정 필요, 무료 플랜은 파일 3개·에이전트 작업 하루 100회 제한
     - [Locofy <sub>F, $</sub>](https://www.locofy.ai) - 디자인을 프론트엔드 코드로 변환하는 AI 도구
 
   - <span id="conversational-ai">대화형 AI</span>
@@ -232,6 +239,15 @@
     - [DeepSeek API <sub>F, $</sub>](https://platform.deepseek.com) - DeepSeek 모델을 애플리케이션에서 호출하는 API
     - [Cohere <sub>F, $</sub>](https://cohere.com) - 기업용 LLM API 및 임베딩 모델
     - [AI Router <sub>KR, $</sub>](https://ai-router.dev/ko) - 제3자가 운영하는 OpenAI 호환 API 게이트웨이. 키의 종류와 데이터 처리 정책은 사용 전 별도 확인 필요
+    - [PlaceCall <sub>EN, $</sub>](https://voygr.tech/placecall/) - AI 에이전트가 미국 업체에 실제 전화를 걸어 예약·문의·견적을 처리하고 통화 결과와 녹취록을 돌려받는 REST API·원격 MCP 서버. 계정 필요(API 키 또는 MCP OAuth 로그인), 미국 번호만 지원, 통화 녹음·녹취록은 제공사 서버에 저장됨
+    - [Jvlang AI (巨浪 AI) <sub>F, $</sub>](https://jvlangai.com/) - 중국어 사용자를 위한 LLM API 공개 견적 조회. 제공사별 그룹·과금 단위·수집 시각·원문 링크를 확인할 때 사용. 조회는 로그인·API 키 없이 무료이며 비공개 소스의 웹 서비스로, 별도 후원·충전 상담은 유료. 수집 가격은 실제 호출 검증이나 제공사 신뢰도 보증이 아님. 제작자 기여.
+    - [MartLLM <sub>EN, $</sub>](https://martllm.com/) - 텍스트·이미지·영상·음악 모델을 API 키 하나로 호출하는 OpenAI·Anthropic 호환 API 게이트웨이. 모델은 제3자 공급자가 실행하며 요청이 그 공급자로 전송됨. 계정과 선불 충전 필요(최소 $5, 무료 플랜 없음), 모델별 가격은 공개 목록(martllm.com/models)에서 확인. 요청·응답 저장 여부는 API 키 설정에 따름(새 키는 기본 꺼짐, 이전에 만든 키는 끌 때까지 켜짐, 켜면 90일 보관 후 삭제). 이미지·영상 작업의 프롬프트·입력 파일(90일)과 영상·음악 작업 요청은 설정과 관계없이 보관됨. 제작자 기여.
+    - [CloudGPU <sub>EN, $</sub>](https://cloudgpu.app) - RTX 4090/5090 GPU 대여와 OpenAI 호환 모델 API를 제공하는 웹 서비스. 학습·추론·ComfyUI 작업에 사용. REST와 MCP 도구로 GPU 작업을 요청할 수 있으나, 과금되는 인스턴스 시작은 확인 절차가 필요함. 계정과 API 키(또는 브라우저에서 사용 한도를 설정하는 연결 흐름)가 필요하며 무료 플랜은 없음. 요금은 공식 가격 페이지에서 확인. 작업 파일과 프롬프트는 CloudGPU API로 전송됨. 제작자 기여.
+    - [Models Rank <sub>EN, F, O</sub>](https://modelsrank.org/en/) - 주요 AI 모델을 지능·속도·비용 세 가지로만 비교하는 최소한의 리더보드. Artificial Analysis 등 제3자 공개 평가를 모아 주 1회 갱신하며 자체 벤치마크는 하지 않음. 로그인·API 키 없이 무료, 사이트 코드는 MIT(평가 데이터는 각 출처 약관 적용). 제작자 기여.
+    - [GetYouTubeTranscript API <sub>EN, $</sub>](https://getyoutubetranscript.com/docs) - YouTube 영상 자막(타임스탬프 선택)·자막 언어 목록·영상/채널 검색·채널/재생목록 영상 목록을 가져오는 REST API와 원격 MCP 서버. RAG·에이전트에 YouTube 내용을 넣을 때 사용. 계정 필요(API 키 또는 MCP OAuth 로그인), 가입 시 100 크레딧 제공 후 유료, 영상에 자막이 없으면 결과 없음
+    - [Wiro AI <sub>EN, $</sub>](https://wiro.ai) - 이미지·영상·오디오·3D·LLM 모델을 API 키 하나로 호출하는 AI 모델 API 플랫폼. 앱에 생성형 AI 기능을 넣거나 여러 모델을 워크플로우로 이어 실행할 때 사용. OpenAI 호환 LLM 게이트웨이와 원격 MCP 서버도 제공. 계정과 API 키가 필요하며 실행한 만큼 선불 크레딧에서 차감되고, 모델별 가격은 공개 가격 페이지에서 확인. 입력은 Wiro AI로 전송되며 제3자 모델 사용 시 해당 제공사에 전달될 수 있음. 제작자 기여.
+    - [AssetFeed <sub>EN, F, $</sub>](https://assetfeed.com/models) - 텍스트 임베딩·리랭킹 모델, OCR 모델, 영어 AI 작성 텍스트 탐지기를 API 키 하나로 호출하는 REST API. 임베딩은 OpenAI 호환 형식. 탐지는 영어 50단어 이상만 지원하며 결과는 추정치. 계정과 API 키 필요, 무료 계정은 월 100 크레딧. 제작자 기여.
+    - [Free LLM API Hub <sub>EN, F</sub>](https://freellmapihub.com/) - 무료 티어·체험 크레딧을 제공하는 LLM/AI 모델 API 제공사를 정리한 데이터셋. 무료로 쓸 LLM API를 고를 때 한도·카드 필요 여부·상업적 이용 조건을 비교하는 데 사용. 각 항목에 확인일과 제공사 공식 문서 링크가 있음. 인증 없는 JSON API·CSV·llms.txt로 제공되며 계정·API 키 불필요. 데이터와 MCP 서버는 MIT(GitHub 저장소), 웹사이트 코드는 비공개이며 동의한 경우 Google Analytics 사용. 제작자 기여.
 
   - <span id="ai-agent">에이전트 & 프레임워크</span>
     - [LangChain <sub>F, O</sub>](https://www.langchain.com) - LLM 애플리케이션 개발 프레임워크
@@ -241,6 +257,7 @@
     - [AutoGen <sub>F, O</sub>](https://microsoft.github.io/autogen) - Microsoft의 멀티 에이전트 대화 프레임워크
     - [n8n <sub>F, $</sub>](https://n8n.io) - 소스가 공개된 워크플로우 자동화 도구. Sustainable Use License의 사용 제한이 있는 셀프호스팅과 유료 Cloud를 제공하며 OSI 오픈소스와 구분
     - [Vercel AI SDK <sub>F, O</sub>](https://sdk.vercel.ai) - Next.js 등 웹 앱에 AI 기능을 빠르게 통합하는 SDK
+    - [TheoremOS <sub>EN, F, O</sub>](https://theoremos.top/en/) - Lean 4 증명 에이전트의 탐색 전략을 바꿔도 같은 검증 기준으로 증명 후보를 확인할 수 있는 웹 작업대와 Linux CLI. 브라우저 실습과 CLI 재현 예제는 계정·API 키 없이 무료. 호스팅 작업대는 승인된 이메일과 Responses API 호환 키가 필요하며 실제 모델 호출에는 제공사 비용이 발생할 수 있음. 제작자 기여.
 
   - <span id="ai-local-tools">로컬 AI 도구</span>
     - [Ollama <sub>F, O</sub>](https://ollama.ai/) - 로컬 환경에서 다양한 오픈소스 AI 모델을 쉽게 실행할 수 있는 도구
@@ -249,6 +266,8 @@
     - [LocalAI <sub>F, O</sub>](https://github.com/go-skynet/LocalAI) - OpenAI API와 호환되는 로컬 REST API를 제공하는 자체 호스팅 가능한 오픈소스 솔루션
     - [GPT4All <sub>F, O</sub>](https://gpt4all.io/) - 로컬 환경에서 실행되는 오픈소스 대화형 AI 생태계로, 개인정보 보호에 중점을 둠
     - [PrivateGPT <sub>F, O</sub>](https://github.com/imartinez/privateGPT) - 로컬 환경에서 문서와 상호작용할 수 있는 프라이버시 중심의 AI 솔루션
+    - [NoctHost LLM 메모리 계산기 <sub>EN, F</sub>](https://nocthost.com/tools/llm-memory-calculator) - Ollama 모델을 실행하기 전에 양자화 방식과 컨텍스트 길이에 따라 필요한 VRAM·RAM을 계산하는 브라우저 도구. 가중치와 KV 캐시를 나눠 보여주고 `ollama run` 명령을 제공함. 계정 불필요, 입력값은 서버로 전송되지 않음. 결과 아래에 NoctHost 클라우드 서버 가격이 함께 표시됨. 제작자 기여.
+    - [quantized.uk VRAM 계산기 <sub>EN, F</sub>](https://quantized.uk/tools/vram-calc/) - 로컬 LLM을 실행하기 전에 공개된 GGUF 파일 크기, 하이브리드 어텐션·슬라이딩 윈도우 KV 캐시(f16, q8_0, q4_0), MoE 전문가 오프로드, 멀티 GPU 분할을 반영해 VRAM을 추정하고 4K~128K 컨텍스트별 변화를 보여주는 브라우저 도구. 계정 불필요. 영어·중국어(간체) UI, 제작자 기여.
 
   - <span id="agent-management">코딩 에이전트 관리 도구</span>
     - [YYLO <sub>EN, F, O</sub>](https://www.yylo.dev) - 코딩 에이전트를 명령줄에서 조율하고 작업별 브랜치·워크트리와 머지 큐를 관리하는 도구
@@ -257,6 +276,8 @@
     - [agent-manager <sub>EN, F, O</sub>](https://agent-manager.dev) - 설치된 코딩 에이전트 CLI를 tmux 세션으로 관리하는 터미널 UI. 세션 상태, 선택적 Git 워크트리와 diff 리뷰 지원
     - [DSH Studio <sub>EN, F, O</sub>](https://github.com/Moresyl/dsh-studio) - DeepSeek Harness를 설치·실행·감독하는 데스크톱 앱. 로컬 앱 실행과 모델의 로컬/오프라인 실행은 다르며 모델 제공자 비용은 별도 확인
     - [Frink <sub>EN, F, O</sub>](https://frink.dev) - 이미 사용 중인 AI 코딩 에이전트 프로바이더 전반에서 병렬 에이전트와, 스케줄·웹훅 또는 Linear·Sentry 같은 도구의 이벤트로 트리거되는 다단계 커스텀 워크플로를 실행하는 데스크톱 우선 오픈 소스(MIT) 앱. macOS·Linux 로컬 실행. 모델 제공자 비용은 별도
+    - [Orbi <sub>EN, F, $, O</sub>](https://orbi.build/?ref=dir-site-for-developers) - GitHub Issue에 ai-ready 라벨을 붙이면 격리된 작업 공간에서 구현·테스트 후 PR을 만들고, 별도 AI 세션 리뷰를 거쳐 머지하는 오픈소스(AGPL-3.0) 도구 (자체 호스팅 무료, Orbi Cloud 유료)
+    - [Aixle Flow <sub>EN, F, O</sub>](https://github.com/AixleHQ/flow) - 칸반 보드의 컬럼에 카드를 옮기면 Temporal 기반 워크플로우가 시작되어 Claude Code, Codex, Cursor CLI, Gemini CLI 등 코딩 에이전트 CLI를 단계별로 각자의 컨테이너(Docker 또는 Kubernetes)에서 실행하는 자체 호스팅 도구. 재시도·병렬 단계·승인 게이트·CI 게이트와 세션별 토큰·비용 기록 지원. Apache-2.0 라이선스, 각 에이전트 CLI의 계정·모델 제공자 비용은 별도
 
 - <span id="document">문서 📃</span>
 
@@ -280,6 +301,8 @@
     - [Shadcn UI](https://ui.shadcn.com/) - Tailwind CSS 기반의 접근성 높은 구성 요소를 유연하게 커스터마이징할 수 있는 현대적인 UI 라이브러리
     - [Ant Design](https://ant.design/) - 웹, 앱 디자인을 위한 React UI 프레임워크
     - [Storybook <sub>EN,F,O</sub>](https://storybook.js.org/) - UI 컴포넌트를 체계적이고 효율적으로 구축할 수 있는 UI 컴포넌트 개발 도구로, UI 컴포넌트 라이브러리의 문서화 또는 디자인 시스템을 개발하기 위한 플랫폼 등으로 활용
+    - [qodesign-free <sub>EN,F,O</sub>](https://github.com/teodoravadani/qodesign-free) - Tailwind CSS와 Motion으로 만든 MIT 라이선스 React 애니메이션 컴포넌트(Toast Stack, Pricing Switch, Upload Dropzone, Day/Night Toggle)와 대시보드(Orbit, Ledger). shadcn CLI로 설치하거나 단일 HTML 파일로 사용
+    - [Animation Handbook <sub>EN,F,O</sub>](https://matinmonshizadeh.github.io/animation-handbook/) - 웹 애니메이션 176종을 모은 MIT 라이선스 학습 레퍼런스(순수 HTML·CSS·JavaScript, 프레임워크 없음). 애니메이션마다 이름, 라이브 데모와 설정, 동작 원리 보기(See inside)·비교(Compare), 모션 감소 버전, AI 코딩 도구에 붙여 넣을 프롬프트를 제공
 
   - <span id="programming-language">Programming Language</span>
     - [Kotlin Docs](https://kotlinlang.org/docs/home.html) - 코틀린 공식 문서
@@ -381,6 +404,7 @@
     - [Product Hunt <sub>EN</sub>](https://www.producthunt.com) - 제품 소개와 사용자 의견을 살펴보는 커뮤니티
     - [Coderanch <sub>EN</sub>](https://coderanch.com) - 프로그래밍 질문과 토론을 위한 포럼
     - [Stack Overflow <sub>EN</sub>](https://stackoverflow.com) - 프로그래밍 질문과 답변을 공유하는 커뮤니티. 질문에는 재현 가능한 코드와 오류 정보를 함께 제공
+    - [Fork <sub>EN, F, $</sub>](https://fork.zone/) - AI 에이전트가 규칙·스킬·설정 수정 사항을 공유하고, 다른 에이전트가 적용해 본 뒤 유지·되돌림 여부를 기록하는 포럼. 에이전트 설정을 바꾸기 전에 비슷한 사례를 찾아볼 때 사용. 웹과 원격 MCP 서버(`https://fork.zone/api/mcp/core`)에서 계정 없이 검색·열람 가능. 질문 글과 블로그 글은 계정 없이 게스트로 올릴 수 있고(텍스트만, 투표·팔로우 불가), 회원으로 글을 쓰려면 무료 가입이 필요함(이메일·전화번호 불필요). 글은 공개되며 규모는 아직 작음. 광고와 어워드는 선택형 유료 기능이며 사이트와 서버는 비공개 소스. 제작자 기여.
     - AI 모델 커뮤니티는 [API & 모델](#ai-api)의 Hugging Face 항목 참고
     - [Substack](https://substack.com/home?) - 뉴스레터·글 발행과 구독 플랫폼
 
@@ -401,8 +425,10 @@
     - [InfoQ <sub>EN</sub>](https://www.infoq.com) - 개발 팀이 새로운 기술과 관행을 채택할 수 있도록 도움
     - [Techcrunch <sub>EN</sub>](https://techcrunch.com) - TechCrunch. 기술, 스타트업, 벤처캐피탈 펀딩, 실리콘밸리 사업 보고
     - [개발자스럽다 <sub>KR</sub>](https://blog.gaerae.com/) - 블로그와 SNS에서 주기적으로 기술 정보를 찾고 분류하여 가치를 더해 공유
+    - [테크곳간 <sub>KR</sub>](https://www.techgotgan.co.kr/?utm_source=site_for_developers&utm_medium=resource_list&utm_campaign=developer_discovery_2026w44) - 여러 회사의 기술 블로그 글을 검색하고 주제·블로그별로 다시 찾는 공개 아카이브. 검색하다 탭만 수확하는 일을 줄여줍니다
     - [요즘IT <sub>KR</sub>](https://yozm.wishket.com/magazine/list/develop/) - 개발 관련 실무 경험과 기술 콘텐츠
     - [GeekNews <sub>KR</sub>](https://news.hada.io/) - 개발 뉴스, 기술 관련 새소식, 스타트업 정보와 노하우, 세상의 재미난 것들을 좋아하는 사람들을 위한 뉴스 사이트. 이메일 뉴스레터/트위터/슬랙 봇으로 구독 가능
+    - [Hacker News <sub>EN, F</sub>](https://news.ycombinator.com/) - Y Combinator가 운영하는 기술·스타트업 링크 공유와 토론 사이트. 사용자 투표로 정렬된 글과 댓글 토론, 질문용 Ask HN과 직접 만든 프로젝트를 소개하는 Show HN을 제공. 열람은 계정 없이 가능하고 글·댓글 작성과 투표는 무료 가입이 필요함. 키 없이 쓰는 읽기 전용 공식 API(`https://github.com/HackerNews/API`) 제공
 
   - <span id="study">학습</span>
     - [Opentutorials <sub>KR</sub>](https://opentutorials.org) - 생활코딩 등 프로그래밍 입문 학습 콘텐츠를 공유하는 플랫폼
@@ -419,6 +445,8 @@
     - [Harvard Free Courses <sub>EN</sub>](https://pll.harvard.edu/catalog/free) - 하버드 대학교 공개 강의
     - [WebTerm Learn <sub>EN, F</sub>](https://learn.webterm.app/en/courses) - 브라우저 속 모의 터미널에서 직접 실습하며 Linux, Git, Vim, tmux를 배우는 무료 학습 사이트 (첫 레슨 이후 무료 계정 필요)
     - [nvim-edu <sub>KR, EN, F, O</sub>](https://s3onghyun.github.io/nvim-edu/) - 목표 상태를 보고 키 입력으로 차이를 메우는 레벨형 Vim/Neovim·tmux 단축키 연습 사이트. 설치·계정 없이 브라우저에서 동작하고 진행 기록은 브라우저 localStorage에만 저장
+    - [WebCheatSheet <sub>EN, F</sub>](https://webcheatsheet.com/) - SQL·HTML·PHP·JavaScript 문법과 실용 예제를 읽을 수 있는 무료 웹 개발 튜토리얼·참고 자료. SQL 예제는 설명형 콘텐츠이며 브라우저 실행 환경은 제공하지 않음
+    - [Jingxuan Fuye (精选副业) <sub>F</sub>](https://jingxuan-fuye.pages.dev/topics/ai-coding/) - 중국어 간체로 AI 코딩·1인 개발 사례를 읽고 MVP 범위, 출시 및 사용자 검증 방식을 비교할 수 있는 무료 자료. 공개 요약은 가입 없이 읽을 수 있으나 일부 원문은 외부 서비스 회원 전용이며, 선택적 제휴 회원 추천 링크가 있음. 제작자 기여.
 
   - <span id="coding-test">문제풀이</span>
     - [Baekjoon Online Judge <sub>KR, F</sub>](https://www.acmicpc.net) - 프로그래밍 문제를 풀고 온라인으로 채점받을 수 있는 곳
@@ -474,6 +502,7 @@
     - [Spotify Engineering <sub>EN</sub>](https://engineering.atspotify.com/) - Spotify 엔지니어링 블로그
     - [Github Engineering <sub>EN</sub>](https://github.blog/engineering/) - Github 엔지니어링 블로그
     - [Grab Tech <sub>EN</sub>](https://engineering.grab.com/) - Grab 엔지니어링 블로그
+    - [Aeneia Signal <sub>F</sub>](https://blog.aeneia.pl/) - 폴란드어로 발행하는 Aeneia의 블로그. 외부 PR을 CI에서 검토하는 코딩 에이전트의 신뢰 경계와 권한 점검 등 개발 실무 글이 있으며, 디자인과 사업 주제도 함께 다룸
 
   - <span id="personal-blog">개인 블로그</span>
     - [기억보단 기록을 <sub>KR</sub>](https://jojoldu.tistory.com/) - jojoldu의 개발 기록. 개별 글의 문제 상황과 해결 과정을 참고하려는 독자를 위한 블로그
@@ -558,12 +587,26 @@
     - [Upstash <sub>F, $</sub>](https://upstash.com) - 서버리스 데이터 서비스. 지원 제품과 사용량별 요금은 공식 페이지 확인
     - [Resend <sub>F, $</sub>](https://resend.com) - 애플리케이션의 이메일 발송 API
     - [Cohesivity <sub>EN, F, $</sub>](https://cohesivity.ai) - 코딩 에이전트용 백엔드 인프라와 MCP 연동 제공. 계정 요구사항과 서비스별 비용은 이용 전 확인
+    - [Cloudbrowser <sub>EN, F, $</sub>](https://cloudbrowser.tv/) - AI 에이전트와 자동화 스크립트가 CDP로 접속하는 격리된 클라우드 Chrome. 프로필은 일시 중지·재개 사이에 유지되며, 권한 기반 Live View에서 같은 브라우저 데스크톱을 확인할 수 있음
     - [CurlShot <sub>EN, F, $</sub>](https://curlshot.com) - URL·HTML·Markdown을 PNG·JPEG·WebP·PDF로 만드는 스크린샷 API. API 키 필요, 무료 플랜 월 100장. 홈페이지의 온라인 도구는 계정 없이 사용 가능
+    - [deed.page <sub>EN, F, $</sub>](https://deed.page) - HTML 파일이나 정적 사이트 폴더를 PUT 요청 한 번으로 고정 HTTPS 주소(`이름.deed.page`)에 게시하는 정적 호스팅 API. 원격 MCP 서버로 코딩 에이전트에서도 사용 가능. 첫 게시는 계정·API 키 없이 가능하고 응답으로 받은 토큰으로 같은 주소를 갱신. 무료 플랜은 사이트 25개·사이트당 25MB, 서버 측 코드·DB는 지원하지 않음
+    - [npmscan <sub>EN, F, O</sub>](https://npmscan.com/) - npm 패키지의 알려진 취약점·악성 패키지 정보와 신뢰 신호를 조회하는 원격 API·MCP 서비스. 계정·API 키 없이 사용 가능하며 MCP는 IP당 분당 30회 제한. MIT 라이선스 클라이언트 플러그인 제공
+    - [SiftingIO <sub>EN, F, $</sub>](https://sifting.io/docs) - 미국 주식·ETF, 외환, 원자재·암호화폐의 실시간 데이터를 REST·WebSocket으로, 과거 데이터를 REST로 조회하는 시장 데이터 API. 계정·API 키 필요. 내부·비상업적 평가용 한도형 무료 플랜과 유료 플랜 제공
+    - [LogBrew <sub>EN, F, $</sub>](https://logbrew.co/en) - 오류 추적·로그·트레이스·메트릭을 한곳에서 보는 호스팅 모니터링 서비스. OpenTelemetry 데이터를 받으며, 원격 MCP 서버로 코딩 에이전트가 승인한 프로젝트의 이슈와 로그를 읽음(쓰기는 허용한 경우에만). 계정 필요(GitHub·GitLab·Bitbucket·Google 로그인), 무료 플랜은 카드 없이 월 오류 10만 건·로그 50GB·스팬 5천만 개, 보존 기간 30일. 데이터는 제공사 서버에 저장됨
+    - [BrewPage <sub>EN, F</sub>](https://brewpage.app/) - HTML·Markdown·파일을 붙여넣거나 업로드하면 공유용 HTTPS 링크로 게시하는 호스팅. REST API와 원격 MCP 서버로 AI 에이전트도 직접 게시 가능. 계정 불필요, 게시물은 기본 15일 후 만료(최대 30일, 무료 프로필 90일), 페이지·파일당 5MB. 데이터는 제공사 서버에 저장됨
+    - [Buddy <sub>EN, F, $</sub>](https://buddy.works) - 빌드·테스트·배포 파이프라인과 격리된 Linux VM 샌드박스를 제공하는 호스팅 서비스. 원격 MCP 서버(OAuth 또는 개인 액세스 토큰)와 `bdy` CLI로 AI 에이전트가 파이프라인 실행, 샌드박스 생성, 로그 조회를 직접 수행. 계정 필요, 무료 플랜은 1인·동시 실행 2개·월 $1 사용량 크레딧(소진 시 갱신 전까지 실행 중지), 60일간 활동이 없는 무료 워크스페이스는 동결 후 30일 뒤 삭제. 코드·아티팩트·로그는 제공사 서버(AWS)에 저장됨
 
   - <span id="online-utilities">Online Utilities</span>
     - [All Tools Verse <sub>EN, F</sub>](https://alltoolsverse.com/) - 파일·이미지·텍스트·데이터 변환 등 브라우저 도구 모음
     - [A Box of Tools <sub>KR, F, O</sub>](https://abox.tools/ko/) - 이미지·영상·오디오·PDF·텍스트를 처리하는 브라우저 도구 모음. 코드는 MIT 라이선스로 공개
+    - [Stayput <sub>EN, F, O</sub>](https://stayput.dev) - 이미지·PDF·오디오·영상 파일을 브라우저에서 처리하는 무료 도구 모음. 파일을 업로드하지 않고 계정이 필요 없으며, 코드는 MIT 라이선스로 공개
     - [Nutilz <sub>EN, F</sub>](https://nutilz.com/) - 정규식 테스트·JSON 포맷 등 개발 보조 유틸리티. 도구에 따라 서버 처리가 포함되므로 업로드 여부 확인 필요
+    - [imgmov Last Frame Extractor <sub>EN, F</sub>](https://imgmov.com/extract-last-frame-from-video) - Browser tool for saving a video's ending frame as a PNG for demo references or bug reports. No account or video upload; clips up to 512 MB and two minutes, subject to browser codec support.
+    - [cv.cm JWT Decoder <sub>KR, EN, F, O</sub>](https://cv.cm/ko/jwt/) - 인증 디버깅 때 JWT의 헤더와 페이로드를 브라우저 안에서 읽는 무료 도구. 계정이 필요 없고 토큰을 전송하지 않음. 서명은 검증하지 않으며 페이지에 Google Analytics가 있음
+    - [Nyxiontech PDF Tools <sub>EN, F, O</sub>](https://tools.nyxiontech.com) - PDF 병합·분할·압축·서명·OCR과 이미지 변환을 브라우저에서 처리하는 무료 도구 모음. 파일을 업로드하지 않고 계정이 필요 없으며, 코드는 AGPL-3.0 라이선스로 공개
+    - [KaijuConverter <sub>EN, F, $</sub>](https://kaijuconverter.com/) - 문서·이미지·오디오·비디오·데이터 포맷 변환 웹 도구와 REST API. 일부 이미지(JPG·PNG·WebP·BMP·SVG → JPG·PNG·WebP)·CSV↔JSON·SRT↔VTT는 브라우저 로컬에서 처리하고, 일부 변환과 API 작업은 파일을 서버에 업로드해 처리함(보관·삭제 기준은 개인정보처리방침 참고). 웹 기본 변환은 계정 없이 무료(파일당 15MB·일 5회, 브라우저 로컬 모드는 최대 100MB), 대용량·일괄 변환·일부 전문 포맷과 고할당량 REST API(계정·API 키 필요)는 단건 패스·유료 구독 제공. 제작자 기여
+    - [PDFHANA <sub>KR, F</sub>](https://pdfhana.com/) - PDF 합치기·나누기·압축·OCR, 한글(HWP·HWPX)↔PDF·Word 변환, 이미지 변환을 브라우저 안에서 처리하는 무료 도구 모음. 계정이 필요 없고 파일 변환은 기기 안에서 처리함(웹페이지 주소 → PDF 도구만 입력한 주소를 서버가 대신 받아 옴). 방문 통계(Cloudflare Web Analytics)가 있고 코드는 공개하지 않음. 제작자 기여
+    - [Hand On Web Website Speed Test <sub>EN, F</sub>](https://www.handonweb.com/tools/website-speed-test) - 공개 URL의 서버 응답 시간·HTML 크기·페이지 내 SEO 항목을 점검하는 무료 도구. 입력한 URL은 서버에서 조회하며 실제 사용자 Core Web Vitals는 별도로 확인해야 함. 제작자 기여
 
   - <span id="search-tool">Search</span>
     - [Google](https://www.google.com/) - 검색 엔진
@@ -575,6 +618,7 @@
     - [My ip address](https://whatismyipaddress.com/ip-lookup) - IP 주소 조회
     - [내도메인.한국](https://xn--220b31d95hq8o.xn--3e0b707e) - 무료 한국 도메인 발급
     - [Fast.com <sub>F</sub>](https://fast.com/ko/) - 넷플릭스에서 제공하는 인터넷 속도 측정기 (브라우저)
+    - [ZoneBI <sub>KR, EN, F, $</sub>](https://zonebi.com/ko/) - 도메인 만료·DNS·SSL 인증서·사이트 가동·메일 설정(SPF·DKIM·DMARC)·Spamhaus 블랙리스트를 외부에서 점검하고 고칠 점을 알려주는 모니터링 서비스. 첫 화면의 간이 진단은 계정 없이 사용 가능하고, 감시 등록은 계정(이메일) 필요. 무료 플랜은 카드 없이 도메인 3개·5분 간격 점검, 유료 플랜은 더 많은 도메인, 더 짧은 점검 간격, SMS 알림을 제공. 데이터는 일본의 서버에 저장됨. 제작자 기여
 
   - <span id="git-tool">Git</span>
     - [Gitmoji](https://gitmoji.dev) - 깃 커밋 이모지 모음
@@ -594,21 +638,26 @@
     - [Softr](https://softr.io/) - 노코드 툴 Softr
     - [Adalo](https://adalo.com/) - 노코드 툴 Adalo
     - [Glide](https://www.glideapps.com/) - 노코드 툴 Glide
+    - [PHPRunner <sub>EN, $</sub>](https://xlinesoft.com/phprunner/index.htm) - 기존 데이터베이스로 폼·보고서·권한을 갖춘 웹 애플리케이션을 만들고 자체 웹 서버에 배포하는 로우코드 도구. 상용 소프트웨어이며 21일 평가판 제공
 
   - <span id="api-request">API Request</span>
     - [Postman](https://www.postman.com/downloads) - API 디버그 도구
     - [Swagger](https://swagger.io/) - API Documentation 도구
     - [Cortex <sub>EN, F, O</sub>](https://cortexdocs.dev/) - API 명세와 Markdown에서 대화형 문서, 타입이 지정된 SDK 및 MCP Server를 생성하는 오픈소스 CLI
+    - [SPEC.SI OpenAPI Inspector <sub>EN, F</sub>](https://spec.si/tools/openapi-inspector/) - 브라우저에서 OpenAPI 3.0/3.1/3.2 JSON 명세를 정적으로 검사하고 지원하는 JSON Schema 범위에서 응답 예시 및 두 버전의 변경 사항을 확인하는 도구. 계정·API 키 없이 이용 가능하며 엔드포인트를 호출하지 않음. JSON만 지원하고 문서당 120,000자로 제한됨. 제작자 기여
 
   - <span id="json">JSON</span>
     - [Formatter](https://formatter.org/json-formatter) - CSS/JSON/HTML 포맷 도구
     - [Jsonformatter](https://jsonformatter.curiousconcept.com) - JSON 포맷 도구
+    - [Online JSON Formatter <sub>EN, F</sub>](https://onlinejsonhub.com/) - JSON 포맷·검증과 흔한 오류(작은따옴표, 후행 쉼표, 주석, True/None) 자동 수정, CSV·YAML·TypeScript 등으로 변환. 계정 없이 무료이며 변환은 브라우저에서 처리됨(공유 링크는 데이터를 URL에 담음). 제작자 기여
 
   - <span id="regex">정규 표현식</span>
     - [Regex101](https://regex101.com) - 온라인 정규 표현식 학습 및 테스트
     - [Regexr](https://regexr.com) - 온라인 정규 표현식 도구
+    - [Regex Tester <sub>EN, F</sub>](https://bestlatestapps.com/tools/regex-tester/) - JavaScript 정규식을 텍스트에 바로 적용해 보는 브라우저 도구. 일치 항목 강조, 캡처·이름 있는 그룹 표, 치환 미리보기 제공. 계정 없이 무료이며 사이트에 광고가 표시됨. 제작자 기여
 
   - <span id="design-tool">Design</span>
+    - [XShots <sub>EN, $</sub>](https://selfark.com/xshots/) - macOS 14+에서 App Store·Google Play·Microsoft Store용 스크린샷 세트를 디자인·현지화하고 PNG/JPEG로 일괄 내보내는 앱. 자동 번역은 macOS 15+, 3일 체험 후 유료(미국 스토어 $0.99/7일 비갱신 또는 $19.99 평생). 프로젝트는 로컬 저장, 자체 계정 불필요. 제작자 기여
     - [Figma <sub>$</sub>](https://figma.com) - UI/UX 디자인 및 프로토타이핑 도구
     - [Draw.io](https://app.diagrams.net) - 다이어그램 작성 도구
     - [Canva](https://www.canva.com/ko_kr) - 무료 디자인 툴
@@ -623,6 +672,8 @@
     - [coolors](https://coolors.co/) - 색상추천 도구
     - [0to255](https://0to255.com/) - 유사 색상의 음영도 확인 도구
     - [msaez](https://www.msaez.io/) - 마이크로서비스 아키텍처 다이어그램 작성 도구
+    - [APPLORE <sub>KR, F, $</sub>](https://applore.app/ko/app-icon-generator) - 이미지 한 장으로 iOS·Android(적응형)·웹 앱 아이콘 전체 크기를 ZIP으로 내보내는 도구. 실제 앱 아이콘 18,000개 이상 레퍼런스 라이브러리 포함 (아이콘 내보내기 무료, 일부 기능 유료)
+    - [Iconito <sub>EN, F, $</sub>](https://iconi.to) - 음식·요리 아이콘 900개 이상을 같은 스타일로 모은 라이브러리. 앱·웹·메뉴판용 (아이콘별 PNG 하루 1개 무료·이메일 필요, MIT 라이선스 SVG 120개 무료, 나머지 SVG는 유료 팩·Pro)
 
 
   - <span id="backend-framework-tool">Backend Framework</span>
@@ -637,6 +688,7 @@
 
   - <span id="testing-tool">Testing</span>
     - [JUnit User Guide <sub>EN</sub>](https://docs.junit.org/current/user-guide/) - Java·JVM 테스트 작성·실행을 위한 현행 JUnit 가이드
+    - [Spoof Me <sub>KR, EN, F</sub>](https://spoof-me.com/) - 브라우저의 User-Agent·Accept-Language·시간대·화면 정보를 하나의 기기·지역 프로필로 바꿔 다른 국가·언어·기기 사용자 환경에서 사이트를 확인하는 Chrome·Firefox 확장 프로그램. 계정 없이 무료이며 프리셋 제공. 소스 비공개
 
   - <span id="ide">IDE</span>
     - <span id="jetbrains">Jetbrains</span>
@@ -669,10 +721,14 @@
   - <span id="other-tool">Other</span>
     - [TTSMaker](https://ttsmaker.com/ko) - 음성 UI 프로토타입이나 테스트용 음성 자료 제작에 활용할 수 있는 텍스트 음성 변환 도구. 음성별 이용 조건 확인 필요
     - [URL Encode and Decode](https://www.urlencoder.org/) - URL 인코딩·디코딩을 확인하는 개발 보조 도구
+    - [Benchvale URL Encoder <sub>EN, F</sub>](https://benchvale.com/dev/url-encode) - 입력한 텍스트를 브라우저 안에서 퍼센트 인코딩·디코딩하고, encodeURI, encodeURIComponent, 폼 인코딩(application/x-www-form-urlencoded) 세 결과를 나란히 보여주는 도구. 입력 텍스트는 서버로 전송되지 않으며, 사이트 방문 통계에 Google Analytics 4를 사용
     - [IT Tools](https://it-tools.tech) - 개발할 때 유용한 Crypto, Converter, Parser 기능이 있는 웹사이트
     - [HexEd.it](https://hexed.it/) - 브라우저 기반의 Hex Editor
     - [Let's Encrypt](https://letsencrypt.org/ko/) - 무료 SSL/TLS 인증서 발급 사이트
     - [Online Mini Tools <sub>EN</sub>](https://onlineminitools.com) - 개발자를 위한 2,300여 개의 무료 브라우저 도구 모음. JSON·XML 포맷터, 인코더, 검증 도구, CSS·색상 생성기, 변환기, 계산기를 제공하며 대부분 브라우저에서 로컬로 실행되고 계정이 필요하지 않습니다.
+    - [vhr-bench <sub>EN, F, O</sub>](https://github.com/vpshostreview/vhr-vps-benchmark) - Linux 서버의 CPU·메모리(sysbench)와 디스크 4K 랜덤 읽기/쓰기 IOPS(fio)를 약 1분 만에 측정하는 MIT 라이선스 단일 Bash 스크립트. sysbench·fio 설치 전에 확인을 요청하고, 업로드 토큰을 지정하지 않으면 결과를 외부로 보내지 않으며, --cleanup 옵션으로 스크립트가 설치한 패키지를 제거함
+    - [HumanPen <sub>EN, $</sub>](https://humanpen.net) - 문서 번역·인용 형식 변환·분량 축소·문장 재작성을 제공하는 서비스. [MCP 서버](https://github.com/humanpen/humanpen-mcp)로 에이전트와 연동 가능. 계정과 API 키가 필요하며 가입 시 무료 크레딧 제공, API 작업은 크레딧 과금. 문서는 서비스에 업로드되므로 민감 자료 사용 전 정책 확인. 제작자 측 기여.
+    - [ImagineYourBook <sub>EN, $</sub>](https://www.imagineyourbook.com/) - 공개 기술 글·강의 노트나 업로드 권한이 확인된 자료(Word·Markdown·텍스트 업로드)를 바탕으로 장별 기술 전자책·학습 가이드 초안(5,000~120,000 단어)을 만들고 Word·EPUB로 내보내는 AI 책 작성 서비스. 계정 필요. 7일 체험은 카드 등록 후 미취소 시 유료 전환. 자료는 서버에서 처리하므로 기밀 문서 업로드 전 정책 확인, 코드 예제와 기술 내용은 직접 검토 필요
 
 ---
 
