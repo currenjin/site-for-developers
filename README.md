@@ -247,6 +247,7 @@
     - [GetYouTubeTranscript API <sub>EN, $</sub>](https://getyoutubetranscript.com/docs) - YouTube 영상 자막(타임스탬프 선택)·자막 언어 목록·영상/채널 검색·채널/재생목록 영상 목록을 가져오는 REST API와 원격 MCP 서버. RAG·에이전트에 YouTube 내용을 넣을 때 사용. 계정 필요(API 키 또는 MCP OAuth 로그인), 가입 시 100 크레딧 제공 후 유료, 영상에 자막이 없으면 결과 없음
     - [Wiro AI <sub>EN, $</sub>](https://wiro.ai) - 이미지·영상·오디오·3D·LLM 모델을 API 키 하나로 호출하는 AI 모델 API 플랫폼. 앱에 생성형 AI 기능을 넣거나 여러 모델을 워크플로우로 이어 실행할 때 사용. OpenAI 호환 LLM 게이트웨이와 원격 MCP 서버도 제공. 계정과 API 키가 필요하며 실행한 만큼 선불 크레딧에서 차감되고, 모델별 가격은 공개 가격 페이지에서 확인. 입력은 Wiro AI로 전송되며 제3자 모델 사용 시 해당 제공사에 전달될 수 있음. 제작자 기여.
     - [AssetFeed <sub>EN, F, $</sub>](https://assetfeed.com/models) - 텍스트 임베딩·리랭킹 모델, OCR 모델, 영어 AI 작성 텍스트 탐지기를 API 키 하나로 호출하는 REST API. 임베딩은 OpenAI 호환 형식. 탐지는 영어 50단어 이상만 지원하며 결과는 추정치. 계정과 API 키 필요, 무료 계정은 월 100 크레딧. 제작자 기여.
+    - [Free LLM API Hub <sub>EN, F</sub>](https://freellmapihub.com/) - 무료 티어·체험 크레딧을 제공하는 LLM/AI 모델 API 제공사를 정리한 데이터셋. 무료로 쓸 LLM API를 고를 때 한도·카드 필요 여부·상업적 이용 조건을 비교하는 데 사용. 각 항목에 확인일과 제공사 공식 문서 링크가 있음. 인증 없는 JSON API·CSV·llms.txt로 제공되며 계정·API 키 불필요. 데이터와 MCP 서버는 MIT(GitHub 저장소), 웹사이트 코드는 비공개이며 동의한 경우 Google Analytics 사용. 제작자 기여.
 
   - <span id="ai-agent">에이전트 & 프레임워크</span>
     - [LangChain <sub>F, O</sub>](https://www.langchain.com) - LLM 애플리케이션 개발 프레임워크
@@ -445,6 +446,7 @@
     - [WebTerm Learn <sub>EN, F</sub>](https://learn.webterm.app/en/courses) - 브라우저 속 모의 터미널에서 직접 실습하며 Linux, Git, Vim, tmux를 배우는 무료 학습 사이트 (첫 레슨 이후 무료 계정 필요)
     - [nvim-edu <sub>KR, EN, F, O</sub>](https://s3onghyun.github.io/nvim-edu/) - 목표 상태를 보고 키 입력으로 차이를 메우는 레벨형 Vim/Neovim·tmux 단축키 연습 사이트. 설치·계정 없이 브라우저에서 동작하고 진행 기록은 브라우저 localStorage에만 저장
     - [WebCheatSheet <sub>EN, F</sub>](https://webcheatsheet.com/) - SQL·HTML·PHP·JavaScript 문법과 실용 예제를 읽을 수 있는 무료 웹 개발 튜토리얼·참고 자료. SQL 예제는 설명형 콘텐츠이며 브라우저 실행 환경은 제공하지 않음
+    - [Jingxuan Fuye (精选副业) <sub>F</sub>](https://jingxuan-fuye.pages.dev/topics/ai-coding/) - 중국어 간체로 AI 코딩·1인 개발 사례를 읽고 MVP 범위, 출시 및 사용자 검증 방식을 비교할 수 있는 무료 자료. 공개 요약은 가입 없이 읽을 수 있으나 일부 원문은 외부 서비스 회원 전용이며, 선택적 제휴 회원 추천 링크가 있음. 제작자 기여.
 
   - <span id="coding-test">문제풀이</span>
     - [Baekjoon Online Judge <sub>KR, F</sub>](https://www.acmicpc.net) - 프로그래밍 문제를 풀고 온라인으로 채점받을 수 있는 곳
@@ -605,7 +607,8 @@
     - [KaijuConverter <sub>EN, F, $</sub>](https://kaijuconverter.com/) - 문서·이미지·오디오·비디오·데이터 포맷 변환 웹 도구와 REST API. 일부 이미지(JPG·PNG·WebP·BMP·SVG → JPG·PNG·WebP)·CSV↔JSON·SRT↔VTT는 브라우저 로컬에서 처리하고, 일부 변환과 API 작업은 파일을 서버에 업로드해 처리함(보관·삭제 기준은 개인정보처리방침 참고). 웹 기본 변환은 계정 없이 무료(파일당 15MB·일 5회, 브라우저 로컬 모드는 최대 100MB), 대용량·일괄 변환·일부 전문 포맷과 고할당량 REST API(계정·API 키 필요)는 단건 패스·유료 구독 제공. 제작자 기여
     - [PDFHANA <sub>KR, F</sub>](https://pdfhana.com/) - PDF 합치기·나누기·압축·OCR, 한글(HWP·HWPX)↔PDF·Word 변환, 이미지 변환을 브라우저 안에서 처리하는 무료 도구 모음. 계정이 필요 없고 파일 변환은 기기 안에서 처리함(웹페이지 주소 → PDF 도구만 입력한 주소를 서버가 대신 받아 옴). 방문 통계(Cloudflare Web Analytics)가 있고 코드는 공개하지 않음. 제작자 기여
     - [Hand On Web Website Speed Test <sub>EN, F</sub>](https://www.handonweb.com/tools/website-speed-test) - 공개 URL의 서버 응답 시간·HTML 크기·페이지 내 SEO 항목을 점검하는 무료 도구. 입력한 URL은 서버에서 조회하며 실제 사용자 Core Web Vitals는 별도로 확인해야 함. 제작자 기여
-    - [Technovier SEO Meta Tag Checker <sub>EN, F</sub>](https://technovier.com/tools/seo-meta-tag-checker) - Check a public page’s title, description, canonical, robots, H1 and social preview fields before release. The URL is fetched on the server; this single-page check does not measure rankings, indexing or JavaScript-rendered content. Provider contribution.
+    - [Mdpresso <sub>EN, F</sub>](https://mdpresso.com/) - PDF를 범위 또는 개별 페이지로 나누고 원하는 페이지만 추출하는 브라우저 도구. 계정 없이 사용하며 파일은 브라우저에서 처리
+    - [Technovier SEO Meta Tag Checker <sub>EN, F</sub>](https://technovier.com/tools/seo-meta-tag-checker) - 배포 전 공개 페이지의 제목·설명·canonical·robots·H1·소셜 미리보기 항목을 확인하는 무료 도구. 입력한 공개 URL은 Technovier 서버에서 조회하며, 검색 순위·색인 여부나 JavaScript 렌더링 콘텐츠는 검증하지 않음. 제작자 기여
 
   - <span id="search-tool">Search</span>
     - [Google](https://www.google.com/) - 검색 엔진
@@ -643,6 +646,7 @@
     - [Postman](https://www.postman.com/downloads) - API 디버그 도구
     - [Swagger](https://swagger.io/) - API Documentation 도구
     - [Cortex <sub>EN, F, O</sub>](https://cortexdocs.dev/) - API 명세와 Markdown에서 대화형 문서, 타입이 지정된 SDK 및 MCP Server를 생성하는 오픈소스 CLI
+    - [SPEC.SI OpenAPI Inspector <sub>EN, F</sub>](https://spec.si/tools/openapi-inspector/) - 브라우저에서 OpenAPI 3.0/3.1/3.2 JSON 명세를 정적으로 검사하고 지원하는 JSON Schema 범위에서 응답 예시 및 두 버전의 변경 사항을 확인하는 도구. 계정·API 키 없이 이용 가능하며 엔드포인트를 호출하지 않음. JSON만 지원하고 문서당 120,000자로 제한됨. 제작자 기여
 
   - <span id="json">JSON</span>
     - [Formatter](https://formatter.org/json-formatter) - CSS/JSON/HTML 포맷 도구
