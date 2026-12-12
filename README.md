@@ -643,6 +643,7 @@
     - [Postman](https://www.postman.com/downloads) - API 디버그 도구
     - [Swagger](https://swagger.io/) - API Documentation 도구
     - [Cortex <sub>EN, F, O</sub>](https://cortexdocs.dev/) - API 명세와 Markdown에서 대화형 문서, 타입이 지정된 SDK 및 MCP Server를 생성하는 오픈소스 CLI
+    - [SPEC.SI OpenAPI Inspector <sub>EN, F</sub>](https://spec.si/tools/openapi-inspector/) - 브라우저에서 OpenAPI 3.0/3.1/3.2 JSON 명세를 정적으로 검사하고 지원하는 JSON Schema 범위에서 응답 예시 및 두 버전의 변경 사항을 확인하는 도구. 계정·API 키 없이 이용 가능하며 엔드포인트를 호출하지 않음. JSON만 지원하고 문서당 120,000자로 제한됨. 제작자 기여
 
   - <span id="json">JSON</span>
     - [Formatter](https://formatter.org/json-formatter) - CSS/JSON/HTML 포맷 도구
