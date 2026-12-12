@@ -713,7 +713,7 @@
       - [Colab](https://colab.research.google.com/?hl=ko#) - 호스팅된 Jupyter 노트북 서비스. 사용 가능한 컴퓨팅 자원과 한도는 플랜·가용성에 따라 달라짐
       - [Xcode](https://developer.apple.com/kr/xcode/) - Apple에서 개발한 통합 개발 환경
       - [online gdb](https://www.onlinegdb.com) - 온라인 컴파일러 및 디버거 도구
-      - [OnlineCompiler.io <sub>EN, F, $</sub>](https://onlinecompiler.io/online-compiler) - 46개 언어의 코드를 계정 없이 브라우저에서 실행하는 온라인 컴파일러. 표준 입력 지원, 코드 실행과 테스트 케이스 채점용 REST API 제공(무료 플랜 월 100,000회)
+      - [OnlineCompiler.io <sub>EN, F, $</sub>](https://onlinecompiler.io/online-compiler) - 46개 언어를 지원하는 온라인 컴파일러. 브라우저 편집기에 입력한 코드는 OnlineCompiler.io 서버의 샌드박스에서 실행되며, 편집기는 계정 없이 쓸 수 있고 표준 입력을 지원함. 코드 실행과 테스트 케이스 채점용 REST API는 API 키가 필요하며 무료 플랜이 있음
       - [MacMD Viewer <sub>EN, $</sub>](https://macmdviewer.com) - README·문서·코딩 에이전트가 작성한 계획 파일 같은 로컬 Markdown 파일을 읽기 위한 macOS 14 이상용 읽기 전용 뷰어. Finder 빠른 보기(Quick Look), Mermaid 다이어그램, 코드 구문 강조, 파일 변경 시 자동 새로고침, PDF 내보내기 지원. 편집 기능은 없으며 19.99달러 일회성 구매
 
   - <span id="other-tool">Other</span>
