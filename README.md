@@ -674,6 +674,7 @@
     - [msaez](https://www.msaez.io/) - 마이크로서비스 아키텍처 다이어그램 작성 도구
     - [APPLORE <sub>KR, F, $</sub>](https://applore.app/ko/app-icon-generator) - 이미지 한 장으로 iOS·Android(적응형)·웹 앱 아이콘 전체 크기를 ZIP으로 내보내는 도구. 실제 앱 아이콘 18,000개 이상 레퍼런스 라이브러리 포함 (아이콘 내보내기 무료, 일부 기능 유료)
     - [Iconito <sub>EN, F, $</sub>](https://iconi.to) - 음식·요리 아이콘 900개 이상을 같은 스타일로 모은 라이브러리. 앱·웹·메뉴판용 (아이콘별 PNG 하루 1개 무료·이메일 필요, MIT 라이선스 SVG 120개 무료, 나머지 SVG는 유료 팩·Pro)
+    - [cv.cm PNG to SVG <sub>KR, EN, F</sub>](https://cv.cm/ko/png-to-svg/) - PNG·JPG 로고나 아이콘을 브라우저 안에서 SVG 벡터(색마다 하나의 path)로 변환하는 무료 도구. 계정이 필요 없고 이미지를 업로드하지 않으며 이 페이지에는 분석 스크립트가 없음. 사진은 도형이 많아 SVG가 커지고, 1,600px보다 큰 이미지는 1,600px로 트레이싱한 뒤 원래 크기로 확대함. 제작자 기여
 
 
   - <span id="backend-framework-tool">Backend Framework</span>
