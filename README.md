@@ -730,6 +730,7 @@
     - [vhr-bench <sub>EN, F, O</sub>](https://github.com/vpshostreview/vhr-vps-benchmark) - Linux 서버의 CPU·메모리(sysbench)와 디스크 4K 랜덤 읽기/쓰기 IOPS(fio)를 약 1분 만에 측정하는 MIT 라이선스 단일 Bash 스크립트. sysbench·fio 설치 전에 확인을 요청하고, 업로드 토큰을 지정하지 않으면 결과를 외부로 보내지 않으며, --cleanup 옵션으로 스크립트가 설치한 패키지를 제거함
     - [HumanPen <sub>EN, $</sub>](https://humanpen.net) - 문서 번역·인용 형식 변환·분량 축소·문장 재작성을 제공하는 서비스. [MCP 서버](https://github.com/humanpen/humanpen-mcp)로 에이전트와 연동 가능. 계정과 API 키가 필요하며 가입 시 무료 크레딧 제공, API 작업은 크레딧 과금. 문서는 서비스에 업로드되므로 민감 자료 사용 전 정책 확인. 제작자 측 기여.
     - [ImagineYourBook <sub>EN, $</sub>](https://www.imagineyourbook.com/) - 공개 기술 글·강의 노트나 업로드 권한이 확인된 자료(Word·Markdown·텍스트 업로드)를 바탕으로 장별 기술 전자책·학습 가이드 초안(5,000~120,000 단어)을 만들고 Word·EPUB로 내보내는 AI 책 작성 서비스. 계정 필요. 7일 체험은 카드 등록 후 미취소 시 유료 전환. 자료는 서버에서 처리하므로 기밀 문서 업로드 전 정책 확인, 코드 예제와 기술 내용은 직접 검토 필요
+    - [AutoCat Dev Tools <sub>EN, F</sub>](https://autocatsol.com/dev/) - JSON·CSV 변환, 정규식 테스트, 해싱, JWT 디코딩, 날짜·대출·복리 계산 등 32가지 도구를 브라우저에서 쓰는 개발 유틸 모음. 가입·결제 없이 이용할 수 있고 계산은 페이지 안 스크립트로 실행되며, 페이지에는 Google Analytics(gtag)·AdSense·A-ADS 스크립트가 포함되어 있어 그 전송 범위는 미확인
 
 ---
 
