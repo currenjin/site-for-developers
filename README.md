@@ -608,6 +608,7 @@
     - [PDFHANA <sub>KR, F</sub>](https://pdfhana.com/) - PDF 합치기·나누기·압축·OCR, 한글(HWP·HWPX)↔PDF·Word 변환, 이미지 변환을 브라우저 안에서 처리하는 무료 도구 모음. 계정이 필요 없고 파일 변환은 기기 안에서 처리함(웹페이지 주소 → PDF 도구만 입력한 주소를 서버가 대신 받아 옴). 방문 통계(Cloudflare Web Analytics)가 있고 코드는 공개하지 않음. 제작자 기여
     - [Hand On Web Website Speed Test <sub>EN, F</sub>](https://www.handonweb.com/tools/website-speed-test) - 공개 URL의 서버 응답 시간·HTML 크기·페이지 내 SEO 항목을 점검하는 무료 도구. 입력한 URL은 서버에서 조회하며 실제 사용자 Core Web Vitals는 별도로 확인해야 함. 제작자 기여
     - [Mdpresso <sub>EN, F</sub>](https://mdpresso.com/) - PDF를 범위 또는 개별 페이지로 나누고 원하는 페이지만 추출하는 브라우저 도구. 계정 없이 사용하며 파일은 브라우저에서 처리
+    - [Technovier SEO Meta Tag Checker <sub>EN, F</sub>](https://technovier.com/tools/seo-meta-tag-checker) - 배포 전 공개 페이지의 제목·설명·canonical·robots·H1·소셜 미리보기 항목을 확인하는 무료 도구. 입력한 공개 URL은 Technovier 서버에서 조회하며, 검색 순위·색인 여부나 JavaScript 렌더링 콘텐츠는 검증하지 않음. 제작자 기여
 
   - <span id="search-tool">Search</span>
     - [Google](https://www.google.com/) - 검색 엔진
