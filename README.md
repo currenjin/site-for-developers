@@ -249,6 +249,7 @@
     - [Wiro AI <sub>EN, $</sub>](https://wiro.ai) - 이미지·영상·오디오·3D·LLM 모델을 API 키 하나로 호출하는 AI 모델 API 플랫폼. 앱에 생성형 AI 기능을 넣거나 여러 모델을 워크플로우로 이어 실행할 때 사용. OpenAI 호환 LLM 게이트웨이와 원격 MCP 서버도 제공. 계정과 API 키가 필요하며 실행한 만큼 선불 크레딧에서 차감되고, 모델별 가격은 공개 가격 페이지에서 확인. 입력은 Wiro AI로 전송되며 제3자 모델 사용 시 해당 제공사에 전달될 수 있음. 제작자 기여.
     - [AssetFeed <sub>EN, F, $</sub>](https://assetfeed.com/models) - 텍스트 임베딩·리랭킹 모델, OCR 모델, 영어 AI 작성 텍스트 탐지기를 API 키 하나로 호출하는 REST API. 임베딩은 OpenAI 호환 형식. 탐지는 영어 50단어 이상만 지원하며 결과는 추정치. 계정과 API 키 필요, 무료 계정은 월 100 크레딧. 제작자 기여.
     - [Free LLM API Hub <sub>EN, F</sub>](https://freellmapihub.com/) - 무료 티어·체험 크레딧을 제공하는 LLM/AI 모델 API 제공사를 정리한 데이터셋. 무료로 쓸 LLM API를 고를 때 한도·카드 필요 여부·상업적 이용 조건을 비교하는 데 사용. 각 항목에 확인일과 제공사 공식 문서 링크가 있음. 인증 없는 JSON API·CSV·llms.txt로 제공되며 계정·API 키 불필요. 데이터와 MCP 서버는 MIT(GitHub 저장소), 웹사이트 코드는 비공개이며 동의한 경우 Google Analytics 사용. 제작자 기여.
+    - [Health Vietnam <sub>EN, F</sub>](https://github.com/healthvietnam/healthvietnam.com) - 의료·영양 에이전트용 `SKILL.md` 스킬 5종과 인증 없는 원격 MCP 서버(`https://healthvietnam.com/mcp`, 읽기 전용 도구 6종)를 제공하는 저장소. 에이전트가 BMI·eGFR·HbA1c 등 41개 임상 계산식(핵심 16종·선별 도구 25종)과 근거 기반 의학 가이드를 암산 없이 결정론적으로 호출할 때 사용. GitHub 저장소 문서는 CC-BY-4.0 공개이며 원격 MCP·웹 계산기는 계정·API 키 없이 무료. 웹 서버 백엔드는 비공개 소스이며 `healthvietnam.com` 일부 웹 경로는 자동화 클라이언트에 Cloudflare 403을 반환할 수 있음. 제작자 기여.
 
   - <span id="ai-agent">에이전트 & 프레임워크</span>
     - [LangChain <sub>F, O</sub>](https://www.langchain.com) - LLM 애플리케이션 개발 프레임워크
