@@ -690,6 +690,7 @@
     - [Prettier](https://prettier.io/) - 여러 언어의 코드 스타일을 자동 정리하는 포매터
     - [ESLint](https://eslint.org/) - 자바스크립트 린터
     - [Biome](https://biomejs.dev/) - Web을 위한 통합 툴체인
+    - [Notebook Doctor <sub>EN, F, O</sub>](https://uniqueoss.com/docs/notebookdoctor) - Python 노트북을 실행하지 않고 `.ipynb` 파일의 셀 실행 순서, 누락된 의존성, 환경에 종속된 경로를 로컬에서 점검하는 도구. 계정·API 키 없이 사용. 제작자 기여
 
   - <span id="testing-tool">Testing</span>
     - [JUnit User Guide <sub>EN</sub>](https://docs.junit.org/current/user-guide/) - Java·JVM 테스트 작성·실행을 위한 현행 JUnit 가이드
