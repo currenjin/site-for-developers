@@ -613,6 +613,7 @@
     - [Hand On Web Website Speed Test <sub>EN, F</sub>](https://www.handonweb.com/tools/website-speed-test) - 공개 URL의 서버 응답 시간·HTML 크기·페이지 내 SEO 항목을 점검하는 무료 도구. 입력한 URL은 서버에서 조회하며 실제 사용자 Core Web Vitals는 별도로 확인해야 함. 제작자 기여
     - [Mdpresso <sub>EN, F</sub>](https://mdpresso.com/) - PDF를 범위 또는 개별 페이지로 나누고 원하는 페이지만 추출하는 브라우저 도구. 계정 없이 사용하며 파일은 브라우저에서 처리
     - [Technovier SEO Meta Tag Checker <sub>EN, F</sub>](https://technovier.com/tools/seo-meta-tag-checker) - 배포 전 공개 페이지의 제목·설명·canonical·robots·H1·소셜 미리보기 항목을 확인하는 무료 도구. 입력한 공개 URL은 Technovier 서버에서 조회하며, 검색 순위·색인 여부나 JavaScript 렌더링 콘텐츠는 검증하지 않음. 제작자 기여
+    - [CoopRank Server Config Generators <sub>EN, F</sub>](https://cooprank.com/en/tools) - 게임 전용 서버(Palworld·Minecraft·Valheim·Factorio 등 11종)의 설정 파일(INI·JSON·XML·TXT)과 UFW 방화벽 명령·JVM 실행 스크립트를 계정 없이 브라우저에서 생성하는 무료 도구 모음. 공개 CC-BY 4.0 RAM·포트 JSON API(`/api/benchmarks`)와 읽기 전용 MCP(`/api/mcp`)도 제공함. 제작자 기여
 
   - <span id="search-tool">Search</span>
     - [Google](https://www.google.com/) - 검색 엔진
