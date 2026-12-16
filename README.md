@@ -197,6 +197,7 @@
     - [bolt.new <sub>F</sub>](https://bolt.new) - 프롬프트로 웹 앱의 코드를 생성·편집하는 AI 빌더
     - [Lovable <sub>F, $</sub>](https://lovable.dev) - AI로 웹 애플리케이션을 빠르게 만드는 노코드 빌더
     - [Taskade Genesis <sub>F, $</sub>](https://www.taskade.com/create) - 프롬프트로 앱·에이전트·자동화를 한 워크스페이스에서 만드는 AI 빌더
+    - [Kliv <sub>KR, F, $</sub>](https://kliv.dev/ko) - 만들고 싶은 웹 앱을 대화로 설명하면 데이터베이스·로그인·결제·이메일·호스팅까지 갖춘 앱을 만드는 AI 빌더. 계정 필요, 무료 플랜은 앱 25개와 빌더 사용량 제한, 결제는 본인 Stripe 계정 연결 필요. 코드는 본인 GitHub 저장소로 동기화 가능
     - [Replit <sub>F, $</sub>](https://replit.com) - AI 기반 브라우저 개발 환경으로 코딩, 실행, 배포까지 한 곳에서
     - [Aider <sub>F, O</sub>](https://aider.chat) - 터미널에서 사용하는 AI 페어 프로그래밍 도구
     - [Continue <sub>F, O</sub>](https://continue.dev) - VS Code & JetBrains용 오픈소스 AI 코딩 어시스턴트
@@ -248,6 +249,7 @@
     - [Wiro AI <sub>EN, $</sub>](https://wiro.ai) - 이미지·영상·오디오·3D·LLM 모델을 API 키 하나로 호출하는 AI 모델 API 플랫폼. 앱에 생성형 AI 기능을 넣거나 여러 모델을 워크플로우로 이어 실행할 때 사용. OpenAI 호환 LLM 게이트웨이와 원격 MCP 서버도 제공. 계정과 API 키가 필요하며 실행한 만큼 선불 크레딧에서 차감되고, 모델별 가격은 공개 가격 페이지에서 확인. 입력은 Wiro AI로 전송되며 제3자 모델 사용 시 해당 제공사에 전달될 수 있음. 제작자 기여.
     - [AssetFeed <sub>EN, F, $</sub>](https://assetfeed.com/models) - 텍스트 임베딩·리랭킹 모델, OCR 모델, 영어 AI 작성 텍스트 탐지기를 API 키 하나로 호출하는 REST API. 임베딩은 OpenAI 호환 형식. 탐지는 영어 50단어 이상만 지원하며 결과는 추정치. 계정과 API 키 필요, 무료 계정은 월 100 크레딧. 제작자 기여.
     - [Free LLM API Hub <sub>EN, F</sub>](https://freellmapihub.com/) - 무료 티어·체험 크레딧을 제공하는 LLM/AI 모델 API 제공사를 정리한 데이터셋. 무료로 쓸 LLM API를 고를 때 한도·카드 필요 여부·상업적 이용 조건을 비교하는 데 사용. 각 항목에 확인일과 제공사 공식 문서 링크가 있음. 인증 없는 JSON API·CSV·llms.txt로 제공되며 계정·API 키 불필요. 데이터와 MCP 서버는 MIT(GitHub 저장소), 웹사이트 코드는 비공개이며 동의한 경우 Google Analytics 사용. 제작자 기여.
+    - [Atlara <sub>EN, $</sub>](https://atlara.ai/) - DeepSeek·GLM·Qwen 등 오픈 모델과 Claude·GPT·Gemini를 API 키 하나로 호출하는 호스팅 OpenAI 호환 API(`https://api.atlara.ai/v1`). 계정·API 키 필요, 토큰 단위 과금. API 요청은 Atlara로 전송되며 모델에 따라 제3자 제공사에 전달될 수 있음. 데이터 처리 정책은 사용 전 atlara.ai/privacy에서 확인. 제작자 기여.
     - [QCode <sub>KR, EN, $</sub>](https://qcode.cc/ko) - Claude Code·Codex CLI·Gemini CLI·Cursor·Cline·Antigravity 같은 AI 코딩 도구에서 Base URL과 API 키만 바꿔 Claude·GPT 등 여러 모델을 호출하는 독립 API 서비스. Anthropic·OpenAI·Google과 제휴하지 않은 제3자가 운영하며, 키 하나로 Anthropic Messages와 OpenAI 호환 프로토콜을 지원. 계정과 선불 결제가 필요하고 무료 플랜은 없음(개인 구독 30일 $9부터, 7일 종량 팩 $4부터). 가격은 한국어 요금 페이지(qcode.cc/ko/models, qcode.cc/ko/pay-as-you-go)에서 확인. 요청은 QCode를 거쳐 상위 모델 제공사로 전송됨. 리셀러용 화이트라벨 프로그램(reseller.qcode.cc) 별도. 제작자 기여.
 
   - <span id="ai-agent">에이전트 & 프레임워크</span>
@@ -593,6 +595,8 @@
     - [deed.page <sub>EN, F, $</sub>](https://deed.page) - HTML 파일이나 정적 사이트 폴더를 PUT 요청 한 번으로 고정 HTTPS 주소(`이름.deed.page`)에 게시하는 정적 호스팅 API. 원격 MCP 서버로 코딩 에이전트에서도 사용 가능. 첫 게시는 계정·API 키 없이 가능하고 응답으로 받은 토큰으로 같은 주소를 갱신. 무료 플랜은 사이트 25개·사이트당 25MB, 서버 측 코드·DB는 지원하지 않음
     - [npmscan <sub>EN, F, O</sub>](https://npmscan.com/) - npm 패키지의 알려진 취약점·악성 패키지 정보와 신뢰 신호를 조회하는 원격 API·MCP 서비스. 계정·API 키 없이 사용 가능하며 MCP는 IP당 분당 30회 제한. MIT 라이선스 클라이언트 플러그인 제공
     - [SiftingIO <sub>EN, F, $</sub>](https://sifting.io/docs) - 미국 주식·ETF, 외환, 원자재·암호화폐의 실시간 데이터를 REST·WebSocket으로, 과거 데이터를 REST로 조회하는 시장 데이터 API. 계정·API 키 필요. 내부·비상업적 평가용 한도형 무료 플랜과 유료 플랜 제공
+    - [AllRatesToday Open API <sub>EN, F, $</sub>](https://allratestoday.com/open-api/) - 환율 조회 REST API. 유럽중앙은행(ECB) 기준환율 약 30개 통화(영업일 1회 갱신)의 환산 API는 계정·API 키 없이 호출 가능하고 CORS를 지원하며 상업적 이용도 무료(공개 페이지에 환율을 표시하면 출처 링크 필요). 일부 중앙은행(Fed·RBI 등)의 최신 공식 환율표도 키 없이 조회 가능하지만 개발·평가·개인·내부용이며, 이를 쓰는 상업용 서비스는 유료 플랜 필요. 한국은행 등 일부 기관의 환율표, 과거 일자 조회, 실시간 시장 환율은 API 키 필요(무료 키는 개발·개인·내부용, 상업용은 유료). 제작자 기여
+    - [SeedTopic <sub>KR, EN, $</sub>](https://seedtopic.com/api-docs?lang=ko) - Reddit 마케팅 자동화와 서브레딧 규정 사전 점검을 제공하는 Customer REST API(OpenAPI 3.1, 한국어·영어 등 7개 언어 문서 지원). 계정·API 키(Bearer)로 게시판 규정 조회, 주문 사전 점검, 공개 여부 확인과 게시물 노출 증빙 조회를 처리하며, 즉시·예약 게시 등 필요한 쓰기 요청에는 멱등성 키(`Idempotency-Key`)를 사용함. 웹 브랜드 진단은 첫 회 무료이며, API 게시·댓글 실행은 선불 크레딧 유료(48시간 유지 보증·보증 기간 내 삭제 확인 시 크레딧 자동 반환). 제작자 기여
     - [LogBrew <sub>EN, F, $</sub>](https://logbrew.co/en) - 오류 추적·로그·트레이스·메트릭을 한곳에서 보는 호스팅 모니터링 서비스. OpenTelemetry 데이터를 받으며, 원격 MCP 서버로 코딩 에이전트가 승인한 프로젝트의 이슈와 로그를 읽음(쓰기는 허용한 경우에만). 계정 필요(GitHub·GitLab·Bitbucket·Google 로그인), 무료 플랜은 카드 없이 월 오류 10만 건·로그 50GB·스팬 5천만 개, 보존 기간 30일. 데이터는 제공사 서버에 저장됨
     - [BrewPage <sub>EN, F</sub>](https://brewpage.app/) - HTML·Markdown·파일을 붙여넣거나 업로드하면 공유용 HTTPS 링크로 게시하는 호스팅. REST API와 원격 MCP 서버로 AI 에이전트도 직접 게시 가능. 계정 불필요, 게시물은 기본 15일 후 만료(최대 30일, 무료 프로필 90일), 페이지·파일당 5MB. 데이터는 제공사 서버에 저장됨
     - [Buddy <sub>EN, F, $</sub>](https://buddy.works) - 빌드·테스트·배포 파이프라인과 격리된 Linux VM 샌드박스를 제공하는 호스팅 서비스. 원격 MCP 서버(OAuth 또는 개인 액세스 토큰)와 `bdy` CLI로 AI 에이전트가 파이프라인 실행, 샌드박스 생성, 로그 조회를 직접 수행. 계정 필요, 무료 플랜은 1인·동시 실행 2개·월 $1 사용량 크레딧(소진 시 갱신 전까지 실행 중지), 60일간 활동이 없는 무료 워크스페이스는 동결 후 30일 뒤 삭제. 코드·아티팩트·로그는 제공사 서버(AWS)에 저장됨
@@ -609,6 +613,8 @@
     - [PDFHANA <sub>KR, F</sub>](https://pdfhana.com/) - PDF 합치기·나누기·압축·OCR, 한글(HWP·HWPX)↔PDF·Word 변환, 이미지 변환을 브라우저 안에서 처리하는 무료 도구 모음. 계정이 필요 없고 파일 변환은 기기 안에서 처리함(웹페이지 주소 → PDF 도구만 입력한 주소를 서버가 대신 받아 옴). 방문 통계(Cloudflare Web Analytics)가 있고 코드는 공개하지 않음. 제작자 기여
     - [Hand On Web Website Speed Test <sub>EN, F</sub>](https://www.handonweb.com/tools/website-speed-test) - 공개 URL의 서버 응답 시간·HTML 크기·페이지 내 SEO 항목을 점검하는 무료 도구. 입력한 URL은 서버에서 조회하며 실제 사용자 Core Web Vitals는 별도로 확인해야 함. 제작자 기여
     - [Mdpresso <sub>EN, F</sub>](https://mdpresso.com/) - PDF를 범위 또는 개별 페이지로 나누고 원하는 페이지만 추출하는 브라우저 도구. 계정 없이 사용하며 파일은 브라우저에서 처리
+    - [Technovier SEO Meta Tag Checker <sub>EN, F</sub>](https://technovier.com/tools/seo-meta-tag-checker) - 배포 전 공개 페이지의 제목·설명·canonical·robots·H1·소셜 미리보기 항목을 확인하는 무료 도구. 입력한 공개 URL은 Technovier 서버에서 조회하며, 검색 순위·색인 여부나 JavaScript 렌더링 콘텐츠는 검증하지 않음. 제작자 기여
+    - [CoopRank Server Config Generators <sub>EN, F</sub>](https://cooprank.com/en/tools) - 게임 전용 서버(Palworld·Minecraft·Valheim·Factorio 등 11종)의 설정 파일(INI·JSON·XML·TXT)과 UFW 방화벽 명령·JVM 실행 스크립트를 계정 없이 브라우저에서 생성하는 무료 도구 모음. 공개 CC-BY 4.0 RAM·포트 JSON API(`/api/benchmarks`)와 읽기 전용 MCP(`/api/mcp`)도 제공함. 제작자 기여
 
   - <span id="search-tool">Search</span>
     - [Google](https://www.google.com/) - 검색 엔진
@@ -621,6 +627,7 @@
     - [내도메인.한국](https://xn--220b31d95hq8o.xn--3e0b707e) - 무료 한국 도메인 발급
     - [Fast.com <sub>F</sub>](https://fast.com/ko/) - 넷플릭스에서 제공하는 인터넷 속도 측정기 (브라우저)
     - [ZoneBI <sub>KR, EN, F, $</sub>](https://zonebi.com/ko/) - 도메인 만료·DNS·SSL 인증서·사이트 가동·메일 설정(SPF·DKIM·DMARC)·Spamhaus 블랙리스트를 외부에서 점검하고 고칠 점을 알려주는 모니터링 서비스. 첫 화면의 간이 진단은 계정 없이 사용 가능하고, 감시 등록은 계정(이메일) 필요. 무료 플랜은 카드 없이 도메인 3개·5분 간격 점검, 유료 플랜은 더 많은 도메인, 더 짧은 점검 간격, SMS 알림을 제공. 데이터는 일본의 서버에 저장됨. 제작자 기여
+    - [12happy <sub>EN, F, $</sub>](https://www.12hpy.com/) - 웹사이트·API·TCP 포트·도메인의 가동 상태를 뉴욕·암스테르담·텔아비브에서 점검하고, 장애는 다른 위치에서 한 번 더 확인한 뒤 이메일·Slack·Microsoft Teams·Discord·Telegram·모바일 앱 푸시로 알리는 업타임 모니터링·상태 페이지 서비스. 감시 등록은 계정 필요. 무료 플랜은 카드 없이 모니터 50개·5분 간격·상태 페이지 1개. 제작자 기여
 
   - <span id="git-tool">Git</span>
     - [Gitmoji](https://gitmoji.dev) - 깃 커밋 이모지 모음
@@ -647,6 +654,7 @@
     - [Swagger](https://swagger.io/) - API Documentation 도구
     - [Cortex <sub>EN, F, O</sub>](https://cortexdocs.dev/) - API 명세와 Markdown에서 대화형 문서, 타입이 지정된 SDK 및 MCP Server를 생성하는 오픈소스 CLI
     - [SPEC.SI OpenAPI Inspector <sub>EN, F</sub>](https://spec.si/tools/openapi-inspector/) - 브라우저에서 OpenAPI 3.0/3.1/3.2 JSON 명세를 정적으로 검사하고 지원하는 JSON Schema 범위에서 응답 예시 및 두 버전의 변경 사항을 확인하는 도구. 계정·API 키 없이 이용 가능하며 엔드포인트를 호출하지 않음. JSON만 지원하고 문서당 120,000자로 제한됨. 제작자 기여
+    - [Kunavo OpenAI → Anthropic API 변환기 <sub>KR, F</sub>](https://kunavo.com/ko/tools/openai-to-anthropic-converter) - OpenAI Chat Completions 요청을 Anthropic Messages 형식으로 변환하고 바뀌거나 제외된 필드를 확인하는 브라우저 도구
 
   - <span id="json">JSON</span>
     - [Formatter](https://formatter.org/json-formatter) - CSS/JSON/HTML 포맷 도구
@@ -687,6 +695,7 @@
     - [Prettier](https://prettier.io/) - 여러 언어의 코드 스타일을 자동 정리하는 포매터
     - [ESLint](https://eslint.org/) - 자바스크립트 린터
     - [Biome](https://biomejs.dev/) - Web을 위한 통합 툴체인
+    - [Notebook Doctor <sub>EN, F, O</sub>](https://uniqueoss.com/docs/notebookdoctor) - Python 노트북을 실행하지 않고 `.ipynb` 파일의 셀 실행 순서, 누락된 의존성, 환경에 종속된 경로를 로컬에서 점검하는 도구. 계정·API 키 없이 사용. 제작자 기여
 
   - <span id="testing-tool">Testing</span>
     - [JUnit User Guide <sub>EN</sub>](https://docs.junit.org/current/user-guide/) - Java·JVM 테스트 작성·실행을 위한 현행 JUnit 가이드
@@ -718,6 +727,7 @@
       - [Colab](https://colab.research.google.com/?hl=ko#) - 호스팅된 Jupyter 노트북 서비스. 사용 가능한 컴퓨팅 자원과 한도는 플랜·가용성에 따라 달라짐
       - [Xcode](https://developer.apple.com/kr/xcode/) - Apple에서 개발한 통합 개발 환경
       - [online gdb](https://www.onlinegdb.com) - 온라인 컴파일러 및 디버거 도구
+      - [OnlineCompiler.io <sub>EN, F, $</sub>](https://onlinecompiler.io/online-compiler) - 46개 언어를 지원하는 온라인 컴파일러. 브라우저 편집기에 입력한 코드는 OnlineCompiler.io 서버의 샌드박스에서 실행되며, 편집기는 계정 없이 쓸 수 있고 표준 입력을 지원함. 코드 실행과 테스트 케이스 채점용 REST API는 API 키가 필요하며 무료 플랜이 있음
       - [MacMD Viewer <sub>EN, $</sub>](https://macmdviewer.com) - README·문서·코딩 에이전트가 작성한 계획 파일 같은 로컬 Markdown 파일을 읽기 위한 macOS 14 이상용 읽기 전용 뷰어. Finder 빠른 보기(Quick Look), Mermaid 다이어그램, 코드 구문 강조, 파일 변경 시 자동 새로고침, PDF 내보내기 지원. 편집 기능은 없으며 19.99달러 일회성 구매
 
   - <span id="other-tool">Other</span>
@@ -728,9 +738,11 @@
     - [HexEd.it](https://hexed.it/) - 브라우저 기반의 Hex Editor
     - [Let's Encrypt](https://letsencrypt.org/ko/) - 무료 SSL/TLS 인증서 발급 사이트
     - [Online Mini Tools <sub>EN</sub>](https://onlineminitools.com) - 개발자를 위한 2,300여 개의 무료 브라우저 도구 모음. JSON·XML 포맷터, 인코더, 검증 도구, CSS·색상 생성기, 변환기, 계산기를 제공하며 대부분 브라우저에서 로컬로 실행되고 계정이 필요하지 않습니다.
+    - [AutoHorse <sub>EN, F, O</sub>](https://autohorse.top/en) - 브라우저 로컬 개발자 유틸리티(Cron, JSON→TypeScript, JWT, Regex, Base64/SHA-256, Unix Timestamp 등)와 OAuth 없이 동작하는 GitHub README SVG 스펙 카드·레포 핀 카드·프로필 비교·2026 연간 리시트 생성기를 제공하는 MIT 오픈소스 웹 도구. 계정·API 키가 필요 없고 로컬 유틸리티 입력은 브라우저 내에서만 처리되며, GitHub 관련 기능은 공개 프로필·저장소 데이터만 Cloudflare Workers 엣지에서 조회함. 제작자 기여
     - [vhr-bench <sub>EN, F, O</sub>](https://github.com/vpshostreview/vhr-vps-benchmark) - Linux 서버의 CPU·메모리(sysbench)와 디스크 4K 랜덤 읽기/쓰기 IOPS(fio)를 약 1분 만에 측정하는 MIT 라이선스 단일 Bash 스크립트. sysbench·fio 설치 전에 확인을 요청하고, 업로드 토큰을 지정하지 않으면 결과를 외부로 보내지 않으며, --cleanup 옵션으로 스크립트가 설치한 패키지를 제거함
     - [HumanPen <sub>EN, $</sub>](https://humanpen.net) - 문서 번역·인용 형식 변환·분량 축소·문장 재작성을 제공하는 서비스. [MCP 서버](https://github.com/humanpen/humanpen-mcp)로 에이전트와 연동 가능. 계정과 API 키가 필요하며 가입 시 무료 크레딧 제공, API 작업은 크레딧 과금. 문서는 서비스에 업로드되므로 민감 자료 사용 전 정책 확인. 제작자 측 기여.
     - [ImagineYourBook <sub>EN, $</sub>](https://www.imagineyourbook.com/) - 공개 기술 글·강의 노트나 업로드 권한이 확인된 자료(Word·Markdown·텍스트 업로드)를 바탕으로 장별 기술 전자책·학습 가이드 초안(5,000~120,000 단어)을 만들고 Word·EPUB로 내보내는 AI 책 작성 서비스. 계정 필요. 7일 체험은 카드 등록 후 미취소 시 유료 전환. 자료는 서버에서 처리하므로 기밀 문서 업로드 전 정책 확인, 코드 예제와 기술 내용은 직접 검토 필요
+    - [AutoCat Dev Tools <sub>EN, F</sub>](https://autocatsol.com/dev/) - 서명 전에 Solana 트랜잭션 수수료를 계산하는 도구 모음: 컴퓨트 유닛 한도 × micro-lamport 단가를 백만으로 나눠 우선순위 수수료를 구하고(올림), 서명당 5,000 lamports 기본 수수료를 더해 lamports·SOL·달러로 보여줍니다. 기본값 200,000 CU × 1,000 micro-lamports면 200 + 5,000 = 5,200 lamports이고, 한도는 런타임 상한 1,400,000 CU에서 잘리며, 지불할 금액을 정하면 그 안에 들어가는 최대 단가를 역산합니다. JSON 변환·정규식 테스트·JWT 디코딩 등 32가지 도구가 같은 모음에 있고 가입·결제 없이 페이지 안 스크립트로 계산하며, 페이지에는 Google Analytics(gtag)·AdSense·A-ADS 스크립트가 포함되어 있어 그 전송 범위는 미확인
 
 ---
 
