@@ -270,6 +270,7 @@
     - [PrivateGPT <sub>F, O</sub>](https://github.com/imartinez/privateGPT) - 로컬 환경에서 문서와 상호작용할 수 있는 프라이버시 중심의 AI 솔루션
     - [NoctHost LLM 메모리 계산기 <sub>EN, F</sub>](https://nocthost.com/tools/llm-memory-calculator) - Ollama 모델을 실행하기 전에 양자화 방식과 컨텍스트 길이에 따라 필요한 VRAM·RAM을 계산하는 브라우저 도구. 가중치와 KV 캐시를 나눠 보여주고 `ollama run` 명령을 제공함. 계정 불필요, 입력값은 서버로 전송되지 않음. 결과 아래에 NoctHost 클라우드 서버 가격이 함께 표시됨. 제작자 기여.
     - [quantized.uk VRAM 계산기 <sub>EN, F</sub>](https://quantized.uk/tools/vram-calc/) - 로컬 LLM을 실행하기 전에 공개된 GGUF 파일 크기, 하이브리드 어텐션·슬라이딩 윈도우 KV 캐시(f16, q8_0, q4_0), MoE 전문가 오프로드, 멀티 GPU 분할을 반영해 VRAM을 추정하고 4K~128K 컨텍스트별 변화를 보여주는 브라우저 도구. 계정 불필요. 영어·중국어(간체) UI, 제작자 기여.
+    - [Knovum <sub>EN, F, O</sub>](https://github.com/madebyzan/knovum) - 노트·PDF·스캔 문서·녹음을 한 캔버스에 모으고 전사·OCR·검색을 기기에서 수행하는 macOS·Windows용 오픈소스(MIT) 지식 작업 공간. 검색 결과는 출처 페이지·문단·녹음 시점으로 되돌아감. 질문 답변에는 사용자가 직접 설정한 모델이 필요하며, 로컬 Ollama를 쓰면 자료가 기기에 남고 클라우드 제공자를 쓰면 해당 질문에 필요한 구절만 전송됨. 계정 불필요, 모델 제공자 비용은 별도. 릴리스 빌드는 기본적으로 하루 1회 익명 시작 이벤트를 보내며 설정의 About에서 끌 수 있음. macOS 14+와 Windows 10 2004+ x64만 지원하고 Linux 빌드는 없음. 제작자 기여.
 
   - <span id="agent-management">코딩 에이전트 관리 도구</span>
     - [YYLO <sub>EN, F, O</sub>](https://www.yylo.dev) - 코딩 에이전트를 명령줄에서 조율하고 작업별 브랜치·워크트리와 머지 큐를 관리하는 도구
