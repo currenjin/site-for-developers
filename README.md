@@ -251,6 +251,7 @@
     - [Free LLM API Hub <sub>EN, F</sub>](https://freellmapihub.com/) - 무료 티어·체험 크레딧을 제공하는 LLM/AI 모델 API 제공사를 정리한 데이터셋. 무료로 쓸 LLM API를 고를 때 한도·카드 필요 여부·상업적 이용 조건을 비교하는 데 사용. 각 항목에 확인일과 제공사 공식 문서 링크가 있음. 인증 없는 JSON API·CSV·llms.txt로 제공되며 계정·API 키 불필요. 데이터와 MCP 서버는 MIT(GitHub 저장소), 웹사이트 코드는 비공개이며 동의한 경우 Google Analytics 사용. 제작자 기여.
     - [Atlara <sub>EN, $</sub>](https://atlara.ai/) - DeepSeek·GLM·Qwen 등 오픈 모델과 Claude·GPT·Gemini를 API 키 하나로 호출하는 호스팅 OpenAI 호환 API(`https://api.atlara.ai/v1`). 계정·API 키 필요, 토큰 단위 과금. API 요청은 Atlara로 전송되며 모델에 따라 제3자 제공사에 전달될 수 있음. 데이터 처리 정책은 사용 전 atlara.ai/privacy에서 확인. 제작자 기여.
     - [QCode <sub>KR, EN, $</sub>](https://qcode.cc/ko) - Claude Code·Codex CLI·Gemini CLI·Cursor·Cline·Antigravity 같은 AI 코딩 도구에서 Base URL과 API 키만 바꿔 Claude·GPT 등 여러 모델을 호출하는 독립 API 서비스. Anthropic·OpenAI·Google과 제휴하지 않은 제3자가 운영하며, 키 하나로 Anthropic Messages와 OpenAI 호환 프로토콜을 지원. 계정과 선불 결제가 필요하고 무료 플랜은 없음(개인 구독 30일 $9부터, 7일 종량 팩 $4부터). 가격은 한국어 요금 페이지(qcode.cc/ko/models, qcode.cc/ko/pay-as-you-go)에서 확인. 요청은 QCode를 거쳐 상위 모델 제공사로 전송됨. 리셀러용 화이트라벨 프로그램(reseller.qcode.cc) 별도. 제작자 기여.
+    - [Magic Hour API <sub>EN, F, $</sub>](https://magichour.ai/api) - 이미지·영상·오디오 생성 및 편집(이미지-투-비디오, 텍스트-투-비디오, 립싱크, 페이스 스왑 등)을 REST API·SDK·MCP로 호출하는 호스팅 AI 미디어 플랫폼. 계정과 API 키가 필요하며 무료 일일 크레딧을 제공하고, 유료 플랜과 API 크레딧 요금은 공식 가격 페이지(`magichour.ai/pricing`)에서 확인. 입력 프롬프트와 미디어는 Magic Hour 서버로 전송·처리되며 데이터 처리 정책은 `magichour.ai/privacy-policy`에서 확인. 제작자 기여.
 
   - <span id="ai-agent">에이전트 & 프레임워크</span>
     - [LangChain <sub>F, O</sub>](https://www.langchain.com) - LLM 애플리케이션 개발 프레임워크
