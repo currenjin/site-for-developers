@@ -206,8 +206,10 @@
     - [Amazon Q Developer (구 CodeWhisperer) <sub>F, $</sub>](https://aws.amazon.com/q/developer/) - AWS의 AI 개발 보조 도구. IDE 플러그인 지원은 2027-04-30 종료 예정이므로 공식 지원 공지 확인
     - [Qodo <sub>F, $</sub>](https://www.qodo.ai) - AI 기반 코드 품질 및 테스트 자동화 도구
     - [Agent QA <sub>EN, F</sub>](https://github.com/vostride/agent-qa) - 자연어 기반 웹·모바일 테스트 도구. FSL-1.1-ALv2의 허용된 사용은 소프트웨어 비용이 없으나 외부 모델·브라우저·기기 서비스 비용은 별도
+    - [agentest <sub>EN, F, O</sub>](https://github.com/srpadmanabhuni/agentest) - 도구를 사용하는 AI 에이전트의 기록된 트레이스(OpenTelemetry GenAI)를 오프라인에서 결정적 규칙으로 검사하는 오픈소스(Apache-2.0) Python 도구. 도구 호출·순서·결과, 승인 절차, 에이전트의 답변이 실제 도구 실행 결과와 맞는지 확인하며 LLM 판정자를 쓰지 않음. 명령줄, pytest, CI에서 실행할 수 있고 MCP 서버도 제공함. 트레이스에 기록되지 않은 동작은 판정하지 못하며, 계정이나 API 키 없이 로컬에서 실행됨. 제작자 기여.
     - [Archcore <sub>EN, F, O</sub>](https://github.com/archcore-ai/archcore) - 스펙, 아키텍처, 결정(ADR), 규칙, 계획을 저장소의 `.archcore/`에 Git으로 관리하고 CLI·MCP 서버·플러그인으로 AI 코딩 에이전트에 프로젝트 컨텍스트를 제공. CLI는 끌 수 없는 자동 업데이트를 하며(쓰기 권한이 없는 경로에 설치하면 멈춤), 설치·업데이트 통계를 전송(`DO_NOT_TRACK=1`로 해제)
     - [AI-Driven Dev <sub>EN, F, O</sub>](https://github.com/ai-driven-dev/framework) - Claude Code, Cursor, Codex 등에서 스펙 작성부터 계획·구현·리뷰·드래프트 PR까지의 개발 흐름을 표준화하는 MIT 프레임워크. 설치되는 구성은 도구마다 다르며, 각 도구의 계정과 모델 비용은 별도.
+    - [a7S Builder <sub>KR, EN, F, O</sub>](https://builder.a7s.ai/ko/) - Codex·Claude Code·Orca·Antigravity 같은 코딩 에이전트와 함께 Cloudflare Workers·D1·R2·`cf` CLI 기반 풀스택 AI 제품과 SaaS를 생성하는 MIT 오픈소스 스타터·생성기. 공식 사이트의 3가지 인터랙티브 데모와 오픈소스 코드·로컬 프리뷰(`pnpm dev`)는 계정·결제 없이 무료(MIT)이나, 실제 배포와 운영 시 사용하는 코딩 에이전트·외부 AI 모델 API·Cloudflare 유료 한도·선택적 결제 게이트웨이(Stripe·Dodo Payments·Waffo)·선택적 분석(A7s.ai) 비용과 계정은 별도. Node.js 24+ 및 pnpm 필요. 제작자 기여.
 
   - <span id="ai-design-tools">디자인 도구</span>
     - [Canva AI <sub>F, $</sub>](https://www.canva.com/ai-image-generator/) - AI 이미지 생성 및 디자인 도구
@@ -251,8 +253,9 @@
     - [Free LLM API Hub <sub>EN, F</sub>](https://freellmapihub.com/) - 무료 티어·체험 크레딧을 제공하는 LLM/AI 모델 API 제공사를 정리한 데이터셋. 무료로 쓸 LLM API를 고를 때 한도·카드 필요 여부·상업적 이용 조건을 비교하는 데 사용. 각 항목에 확인일과 제공사 공식 문서 링크가 있음. 인증 없는 JSON API·CSV·llms.txt로 제공되며 계정·API 키 불필요. 데이터와 MCP 서버는 MIT(GitHub 저장소), 웹사이트 코드는 비공개이며 동의한 경우 Google Analytics 사용. 제작자 기여.
     - [Atlara <sub>EN, $</sub>](https://atlara.ai/) - DeepSeek·GLM·Qwen 등 오픈 모델과 Claude·GPT·Gemini를 API 키 하나로 호출하는 호스팅 OpenAI 호환 API(`https://api.atlara.ai/v1`). 계정·API 키 필요, 토큰 단위 과금. API 요청은 Atlara로 전송되며 모델에 따라 제3자 제공사에 전달될 수 있음. 데이터 처리 정책은 사용 전 atlara.ai/privacy에서 확인. 제작자 기여.
     - [QCode <sub>KR, EN, $</sub>](https://qcode.cc/ko) - Claude Code·Codex CLI·Gemini CLI·Cursor·Cline·Antigravity 같은 AI 코딩 도구에서 Base URL과 API 키만 바꿔 Claude·GPT 등 여러 모델을 호출하는 독립 API 서비스. Anthropic·OpenAI·Google과 제휴하지 않은 제3자가 운영하며, 키 하나로 Anthropic Messages와 OpenAI 호환 프로토콜을 지원. 계정과 선불 결제가 필요하고 무료 플랜은 없음(개인 구독 30일 $9부터, 7일 종량 팩 $4부터). 가격은 한국어 요금 페이지(qcode.cc/ko/models, qcode.cc/ko/pay-as-you-go)에서 확인. 요청은 QCode를 거쳐 상위 모델 제공사로 전송됨. 리셀러용 화이트라벨 프로그램(reseller.qcode.cc) 별도. 제작자 기여.
-    - [Magic Hour API <sub>EN, F, $</sub>](https://magichour.ai/api) - 이미지·영상·오디오 생성 및 편집(이미지-투-비디오, 텍스트-투-비디오, 립싱크, 페이스 스왑 등)을 REST API·SDK·MCP로 호출하는 호스팅 AI 미디어 플랫폼. 계정과 API 키가 필요하며 무료 일일 크레딧을 제공하고, 유료 플랜과 API 크레딧 요금은 공식 가격 페이지(`magichour.ai/pricing`)에서 확인. 입력 프롬프트와 미디어는 Magic Hour 서버로 전송·처리되며 데이터 처리 정책은 `magichour.ai/privacy-policy`에서 확인. 제작자 기여.
+    - [Hopscotch <sub>EN, $</sub>](https://hopscotchlabs.ai/) - GLM·Kimi·Gemini·Claude 등 여러 제공사의 모델을 API 키 하나로 호출하는 OpenAI 호환 LLM 라우터(`https://api.hopscotchlabs.ai/v1`). 모델 ID는 `z-ai/glm-5.3`처럼 `제공사/모델` 형식. 계정·API 키 필요, 선불 크레딧에서 토큰 단위로 차감되며 모델별 가격은 hopscotchlabs.ai/models에서 확인. 임베딩 API는 없음. 요청은 Hopscotch를 거쳐 모델 제공사로 전달되며, 기본 설정에서는 프롬프트·응답을 저장하지 않고 요청 메타데이터만 보관(hopscotchlabs.ai/privacy). 제작자 기여.
 
+    - [Magic Hour API <sub>EN, F, $</sub>](https://magichour.ai/api) - 이미지·영상·오디오 생성 및 편집(이미지-투-비디오, 텍스트-투-비디오, 립싱크, 페이스 스왑 등)을 REST API·SDK·MCP로 호출하는 호스팅 AI 미디어 플랫폼. 계정과 API 키가 필요하며 무료 일일 크레딧을 제공하고, 유료 플랜과 API 크레딧 요금은 공식 가격 페이지(`magichour.ai/pricing`)에서 확인. 입력 프롬프트와 미디어는 Magic Hour 서버로 전송·처리되며 데이터 처리 정책은 `magichour.ai/privacy-policy`에서 확인. 제작자 기여.
   - <span id="ai-agent">에이전트 & 프레임워크</span>
     - [LangChain <sub>F, O</sub>](https://www.langchain.com) - LLM 애플리케이션 개발 프레임워크
     - [LangGraph <sub>F, O</sub>](https://www.langchain.com/langgraph) - 그래프 기반 AI 에이전트 워크플로우 구축 도구
@@ -602,6 +605,7 @@
     - [LogBrew <sub>EN, F, $</sub>](https://logbrew.co/en) - 오류 추적·로그·트레이스·메트릭을 한곳에서 보는 호스팅 모니터링 서비스. OpenTelemetry 데이터를 받으며, 원격 MCP 서버로 코딩 에이전트가 승인한 프로젝트의 이슈와 로그를 읽음(쓰기는 허용한 경우에만). 계정 필요(GitHub·GitLab·Bitbucket·Google 로그인), 무료 플랜은 카드 없이 월 오류 10만 건·로그 50GB·스팬 5천만 개, 보존 기간 30일. 데이터는 제공사 서버에 저장됨
     - [BrewPage <sub>EN, F</sub>](https://brewpage.app/) - HTML·Markdown·파일을 붙여넣거나 업로드하면 공유용 HTTPS 링크로 게시하는 호스팅. REST API와 원격 MCP 서버로 AI 에이전트도 직접 게시 가능. 계정 불필요, 게시물은 기본 15일 후 만료(최대 30일, 무료 프로필 90일), 페이지·파일당 5MB. 데이터는 제공사 서버에 저장됨
     - [Buddy <sub>EN, F, $</sub>](https://buddy.works) - 빌드·테스트·배포 파이프라인과 격리된 Linux VM 샌드박스를 제공하는 호스팅 서비스. 원격 MCP 서버(OAuth 또는 개인 액세스 토큰)와 `bdy` CLI로 AI 에이전트가 파이프라인 실행, 샌드박스 생성, 로그 조회를 직접 수행. 계정 필요, 무료 플랜은 1인·동시 실행 2개·월 $1 사용량 크레딧(소진 시 갱신 전까지 실행 중지), 60일간 활동이 없는 무료 워크스페이스는 동결 후 30일 뒤 삭제. 코드·아티팩트·로그는 제공사 서버(AWS)에 저장됨
+    - [Korean Romanize <sub>EN, F</sub>](https://korean-romanize.pages.dev) - 한글 주소·지명·간판 문구를 국어의 로마자 표기법(2000)으로 변환하는 API. 계정·API 키 없이 JSON `POST`로 호출하고, 같은 기능을 원격 MCP 서버(`/mcp`, 도구 `romanize`)로도 제공. 규칙 기반이라 인명은 본인 표기와 다를 수 있음. 제작자 기여
 
   - <span id="online-utilities">Online Utilities</span>
     - [All Tools Verse <sub>EN, F</sub>](https://alltoolsverse.com/) - 파일·이미지·텍스트·데이터 변환 등 브라우저 도구 모음
