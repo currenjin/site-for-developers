@@ -206,6 +206,7 @@
     - [Amazon Q Developer (구 CodeWhisperer) <sub>F, $</sub>](https://aws.amazon.com/q/developer/) - AWS의 AI 개발 보조 도구. IDE 플러그인 지원은 2027-04-30 종료 예정이므로 공식 지원 공지 확인
     - [Qodo <sub>F, $</sub>](https://www.qodo.ai) - AI 기반 코드 품질 및 테스트 자동화 도구
     - [Agent QA <sub>EN, F</sub>](https://github.com/vostride/agent-qa) - 자연어 기반 웹·모바일 테스트 도구. FSL-1.1-ALv2의 허용된 사용은 소프트웨어 비용이 없으나 외부 모델·브라우저·기기 서비스 비용은 별도
+    - [agentest <sub>EN, F, O</sub>](https://github.com/srpadmanabhuni/agentest) - 도구를 사용하는 AI 에이전트의 기록된 트레이스(OpenTelemetry GenAI)를 오프라인에서 결정적 규칙으로 검사하는 오픈소스(Apache-2.0) Python 도구. 도구 호출·순서·결과, 승인 절차, 에이전트의 답변이 실제 도구 실행 결과와 맞는지 확인하며 LLM 판정자를 쓰지 않음. 명령줄, pytest, CI에서 실행할 수 있고 MCP 서버도 제공함. 트레이스에 기록되지 않은 동작은 판정하지 못하며, 계정이나 API 키 없이 로컬에서 실행됨. 제작자 기여.
     - [Archcore <sub>EN, F, O</sub>](https://github.com/archcore-ai/archcore) - 스펙, 아키텍처, 결정(ADR), 규칙, 계획을 저장소의 `.archcore/`에 Git으로 관리하고 CLI·MCP 서버·플러그인으로 AI 코딩 에이전트에 프로젝트 컨텍스트를 제공. CLI는 끌 수 없는 자동 업데이트를 하며(쓰기 권한이 없는 경로에 설치하면 멈춤), 설치·업데이트 통계를 전송(`DO_NOT_TRACK=1`로 해제)
     - [AI-Driven Dev <sub>EN, F, O</sub>](https://github.com/ai-driven-dev/framework) - Claude Code, Cursor, Codex 등에서 스펙 작성부터 계획·구현·리뷰·드래프트 PR까지의 개발 흐름을 표준화하는 MIT 프레임워크. 설치되는 구성은 도구마다 다르며, 각 도구의 계정과 모델 비용은 별도.
 
