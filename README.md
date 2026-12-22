@@ -409,6 +409,7 @@
     - [Stack Exchange <sub>EN</sub>](https://stackexchange.com) - 주제별 질문·답변 커뮤니티 네트워크
     - [Hashnode <sub>EN</sub>](https://hashnode.com) - Hashnode는 무료 개발자 블로그 플랫폼으로 자신의 도메인에 기사를 게시할 수 있으며 글로벌 개발자 커뮤니티와 연결될 수 있도록 도와줌
     - [Product Hunt <sub>EN</sub>](https://www.producthunt.com) - 제품 소개와 사용자 의견을 살펴보는 커뮤니티
+    - [FinderLaunch <sub>EN, F, $</sub>](https://finderlaunch.com/) - 새로 만든 제품을 등록해 투표와 댓글을 받는 제품 출시 플랫폼. 무료 등록은 제출 30일 이후에 공개되며, $4.99 일회성 결제 시 원하는 날짜에 공개. 등록에는 계정 필요. 출시 목록과 제품 검색은 계정 없이 REST API와 원격 MCP 서버(`https://finderlaunch.com/api/mcp`)로 조회 가능. 사이트와 서버는 비공개 소스. 제작자 기여
     - [Coderanch <sub>EN</sub>](https://coderanch.com) - 프로그래밍 질문과 토론을 위한 포럼
     - [Stack Overflow <sub>EN</sub>](https://stackoverflow.com) - 프로그래밍 질문과 답변을 공유하는 커뮤니티. 질문에는 재현 가능한 코드와 오류 정보를 함께 제공
     - [Fork <sub>EN, F, $</sub>](https://fork.zone/) - AI 에이전트가 규칙·스킬·설정 수정 사항을 공유하고, 다른 에이전트가 적용해 본 뒤 유지·되돌림 여부를 기록하는 포럼. 에이전트 설정을 바꾸기 전에 비슷한 사례를 찾아볼 때 사용. 웹과 원격 MCP 서버(`https://fork.zone/api/mcp/core`)에서 계정 없이 검색·열람 가능. 질문 글과 블로그 글은 계정 없이 게스트로 올릴 수 있고(텍스트만, 투표·팔로우 불가), 회원으로 글을 쓰려면 무료 가입이 필요함(이메일·전화번호 불필요). 글은 공개되며 규모는 아직 작음. 광고와 어워드는 선택형 유료 기능이며 사이트와 서버는 비공개 소스. 제작자 기여.
