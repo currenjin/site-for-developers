@@ -255,6 +255,7 @@
     - [QCode <sub>KR, EN, $</sub>](https://qcode.cc/ko) - Claude Code·Codex CLI·Gemini CLI·Cursor·Cline·Antigravity 같은 AI 코딩 도구에서 Base URL과 API 키만 바꿔 Claude·GPT 등 여러 모델을 호출하는 독립 API 서비스. Anthropic·OpenAI·Google과 제휴하지 않은 제3자가 운영하며, 키 하나로 Anthropic Messages와 OpenAI 호환 프로토콜을 지원. 계정과 선불 결제가 필요하고 무료 플랜은 없음(개인 구독 30일 $9부터, 7일 종량 팩 $4부터). 가격은 한국어 요금 페이지(qcode.cc/ko/models, qcode.cc/ko/pay-as-you-go)에서 확인. 요청은 QCode를 거쳐 상위 모델 제공사로 전송됨. 리셀러용 화이트라벨 프로그램(reseller.qcode.cc) 별도. 제작자 기여.
     - [Hopscotch <sub>EN, $</sub>](https://hopscotchlabs.ai/) - GLM·Kimi·Gemini·Claude 등 여러 제공사의 모델을 API 키 하나로 호출하는 OpenAI 호환 LLM 라우터(`https://api.hopscotchlabs.ai/v1`). 모델 ID는 `z-ai/glm-5.3`처럼 `제공사/모델` 형식. 계정·API 키 필요, 선불 크레딧에서 토큰 단위로 차감되며 모델별 가격은 hopscotchlabs.ai/models에서 확인. 임베딩 API는 없음. 요청은 Hopscotch를 거쳐 모델 제공사로 전달되며, 기본 설정에서는 프롬프트·응답을 저장하지 않고 요청 메타데이터만 보관(hopscotchlabs.ai/privacy). 제작자 기여.
 
+    - [Jev Agent <sub>EN, F, $</sub>](https://jev-agent.com/api-access) - 개발자가 선택·점수·비교 판단을 앱에 넣는 호스팅 REST API·원격 MCP 서비스. 계정과 이 사이트 전용 API 키 필요. 매월 5크레딧 무료 제공, 추가 크레딧은 일회성 구매. 요청은 입력 1,000토큰 단위로 올림 과금(최소 1크레딧). 폐쇄형 제3자 서비스이며 TypeSafe와 무관함. 제작자 기여.
   - <span id="ai-agent">에이전트 & 프레임워크</span>
     - [LangChain <sub>F, O</sub>](https://www.langchain.com) - LLM 애플리케이션 개발 프레임워크
     - [LangGraph <sub>F, O</sub>](https://www.langchain.com/langgraph) - 그래프 기반 AI 에이전트 워크플로우 구축 도구
