@@ -624,6 +624,7 @@
     - [Technovier SEO Meta Tag Checker <sub>EN, F</sub>](https://technovier.com/tools/seo-meta-tag-checker) - 배포 전 공개 페이지의 제목·설명·canonical·robots·H1·소셜 미리보기 항목을 확인하는 무료 도구. 입력한 공개 URL은 Technovier 서버에서 조회하며, 검색 순위·색인 여부나 JavaScript 렌더링 콘텐츠는 검증하지 않음. 제작자 기여
     - [CoopRank Server Config Generators <sub>EN, F</sub>](https://cooprank.com/en/tools) - 게임 전용 서버(Palworld·Minecraft·Valheim·Factorio 등 11종)의 설정 파일(INI·JSON·XML·TXT)과 UFW 방화벽 명령·JVM 실행 스크립트를 계정 없이 브라우저에서 생성하는 무료 도구 모음. 공개 CC-BY 4.0 RAM·포트 JSON API(`/api/benchmarks`)와 읽기 전용 MCP(`/api/mcp`)도 제공함. 제작자 기여
     - [Seonix Redirect Checker <sub>EN, F</sub>](https://seonix.ai/tools/redirect-checker) - 배포·도메인 이전 뒤 URL의 리디렉션 단계마다 상태 코드·Location·응답 시간을 확인하는 무료 도구. http/https·www 변형이 같은 최종 URL로 끝나는지도 점검. 계정이 필요 없고 입력한 공개 URL은 Seonix 서버에서 조회하며, JavaScript 리디렉션은 따라가지 않음. 제작자 기여
+    - [LocalFileKit <sub>EN, F</sub>](https://www.getlocalfilekit.com/) - 이미지 압축·크기 조정·형식 변환(JPG·PNG·WebP·AVIF 등), 영상 압축·영상→GIF·오디오 추출(ffmpeg.wasm), PDF 병합·분할·회전·이미지 변환을 브라우저에서 처리하는 무료 도구 모음. 계정이 필요 없으며, 사이트 안내상 파일은 업로드 없이 브라우저에서 처리됨. 페이지에 Google AdSense 광고가 있고 코드는 오픈소스 라이선스로 공개하지 않음. 제작자 기여
 
   - <span id="search-tool">Search</span>
     - [Google](https://www.google.com/) - 검색 엔진
