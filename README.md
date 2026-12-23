@@ -465,6 +465,7 @@
     - [코딩도장 <sub>KR</sub>](https://codingdojang.com) - 프로그래밍 문제풀이를 통해서 코딩 실력을 수련
     - [LeetCode <sub>EN, $</sub>](https://leetcode.com/) - 알고리즘 문제 풀이와 기술 면접 대비를 위한 연습 플랫폼
     - [solved.ac <sub>KR</sub>](https://solved.ac) - 알고리즘 문제해결 학습의 이정표 Baekjoon Online Judge 문제들의 난이도 및 티어 정보를 제공하는 사이트
+    - [FrontendAtlas <sub>EN, F, $</sub>](https://frontendatlas.com/coding) - 프론트엔드 면접용 코딩 문제(JavaScript 함수, HTML·CSS·React·Angular·Vue UI 구현)를 브라우저 편집기에서 풀고 테스트로 확인하는 영어 연습 사이트. 일부 문제는 계정 없이 무료로 풀 수 있고 나머지는 유료 플랜이 필요함. 제작자 기여
 
 - <span id="blog">블로그 📚</span>
   - <span id="team-blog">팀 블로그</span>
