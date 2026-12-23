@@ -607,6 +607,7 @@
     - [Buddy <sub>EN, F, $</sub>](https://buddy.works) - 빌드·테스트·배포 파이프라인과 격리된 Linux VM 샌드박스를 제공하는 호스팅 서비스. 원격 MCP 서버(OAuth 또는 개인 액세스 토큰)와 `bdy` CLI로 AI 에이전트가 파이프라인 실행, 샌드박스 생성, 로그 조회를 직접 수행. 계정 필요, 무료 플랜은 1인·동시 실행 2개·월 $1 사용량 크레딧(소진 시 갱신 전까지 실행 중지), 60일간 활동이 없는 무료 워크스페이스는 동결 후 30일 뒤 삭제. 코드·아티팩트·로그는 제공사 서버(AWS)에 저장됨
     - [Korean Romanize <sub>EN, F</sub>](https://korean-romanize.pages.dev) - 한글 주소·지명·간판 문구를 국어의 로마자 표기법(2000)으로 변환하는 API. 계정·API 키 없이 JSON `POST`로 호출하고, 같은 기능을 원격 MCP 서버(`/mcp`, 도구 `romanize`)로도 제공. 규칙 기반이라 인명은 본인 표기와 다를 수 있음. 제작자 기여
 
+    - [Tivrin MCP & OpenAPI <sub>EN, F, $</sub>](https://tivrin.com/connector) - 520,000+개 이상의 실시간 채용 공고, 급여 벤치마크, 비자 스폰서 정보를 키·로그인 없이 조회하는 공개 원격 MCP 서버(`/mcp/public`)와 OpenAPI 명세(`/openapi.json`). 읽기 전용 공개 MCP·REST 조회는 계정 없이 지속 무료로 이용 가능하며, 개인화 매칭·지원서 자동화·채용 게시 워크플로는 계정 및 OAuth(`/mcp`) 또는 유료 웹·채용 플랜이 필요. 제작자 측 이해관계자 기여
   - <span id="online-utilities">Online Utilities</span>
     - [All Tools Verse <sub>EN, F</sub>](https://alltoolsverse.com/) - 파일·이미지·텍스트·데이터 변환 등 브라우저 도구 모음
     - [A Box of Tools <sub>KR, F, O</sub>](https://abox.tools/ko/) - 이미지·영상·오디오·PDF·텍스트를 처리하는 브라우저 도구 모음. 코드는 MIT 라이선스로 공개
