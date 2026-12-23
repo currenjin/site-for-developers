@@ -206,8 +206,10 @@
     - [Amazon Q Developer (구 CodeWhisperer) <sub>F, $</sub>](https://aws.amazon.com/q/developer/) - AWS의 AI 개발 보조 도구. IDE 플러그인 지원은 2027-04-30 종료 예정이므로 공식 지원 공지 확인
     - [Qodo <sub>F, $</sub>](https://www.qodo.ai) - AI 기반 코드 품질 및 테스트 자동화 도구
     - [Agent QA <sub>EN, F</sub>](https://github.com/vostride/agent-qa) - 자연어 기반 웹·모바일 테스트 도구. FSL-1.1-ALv2의 허용된 사용은 소프트웨어 비용이 없으나 외부 모델·브라우저·기기 서비스 비용은 별도
+    - [agentest <sub>EN, F, O</sub>](https://github.com/srpadmanabhuni/agentest) - 도구를 사용하는 AI 에이전트의 기록된 트레이스(OpenTelemetry GenAI)를 오프라인에서 결정적 규칙으로 검사하는 오픈소스(Apache-2.0) Python 도구. 도구 호출·순서·결과, 승인 절차, 에이전트의 답변이 실제 도구 실행 결과와 맞는지 확인하며 LLM 판정자를 쓰지 않음. 명령줄, pytest, CI에서 실행할 수 있고 MCP 서버도 제공함. 트레이스에 기록되지 않은 동작은 판정하지 못하며, 계정이나 API 키 없이 로컬에서 실행됨. 제작자 기여.
     - [Archcore <sub>EN, F, O</sub>](https://github.com/archcore-ai/archcore) - 스펙, 아키텍처, 결정(ADR), 규칙, 계획을 저장소의 `.archcore/`에 Git으로 관리하고 CLI·MCP 서버·플러그인으로 AI 코딩 에이전트에 프로젝트 컨텍스트를 제공. CLI는 끌 수 없는 자동 업데이트를 하며(쓰기 권한이 없는 경로에 설치하면 멈춤), 설치·업데이트 통계를 전송(`DO_NOT_TRACK=1`로 해제)
     - [AI-Driven Dev <sub>EN, F, O</sub>](https://github.com/ai-driven-dev/framework) - Claude Code, Cursor, Codex 등에서 스펙 작성부터 계획·구현·리뷰·드래프트 PR까지의 개발 흐름을 표준화하는 MIT 프레임워크. 설치되는 구성은 도구마다 다르며, 각 도구의 계정과 모델 비용은 별도.
+    - [a7S Builder <sub>KR, EN, F, O</sub>](https://builder.a7s.ai/ko/) - Codex·Claude Code·Orca·Antigravity 같은 코딩 에이전트와 함께 Cloudflare Workers·D1·R2·`cf` CLI 기반 풀스택 AI 제품과 SaaS를 생성하는 MIT 오픈소스 스타터·생성기. 공식 사이트의 3가지 인터랙티브 데모와 오픈소스 코드·로컬 프리뷰(`pnpm dev`)는 계정·결제 없이 무료(MIT)이나, 실제 배포와 운영 시 사용하는 코딩 에이전트·외부 AI 모델 API·Cloudflare 유료 한도·선택적 결제 게이트웨이(Stripe·Dodo Payments·Waffo)·선택적 분석(A7s.ai) 비용과 계정은 별도. Node.js 24+ 및 pnpm 필요. 제작자 기여.
 
   - <span id="ai-design-tools">디자인 도구</span>
     - [Canva AI <sub>F, $</sub>](https://www.canva.com/ai-image-generator/) - AI 이미지 생성 및 디자인 도구
@@ -251,6 +253,7 @@
     - [Free LLM API Hub <sub>EN, F</sub>](https://freellmapihub.com/) - 무료 티어·체험 크레딧을 제공하는 LLM/AI 모델 API 제공사를 정리한 데이터셋. 무료로 쓸 LLM API를 고를 때 한도·카드 필요 여부·상업적 이용 조건을 비교하는 데 사용. 각 항목에 확인일과 제공사 공식 문서 링크가 있음. 인증 없는 JSON API·CSV·llms.txt로 제공되며 계정·API 키 불필요. 데이터와 MCP 서버는 MIT(GitHub 저장소), 웹사이트 코드는 비공개이며 동의한 경우 Google Analytics 사용. 제작자 기여.
     - [Atlara <sub>EN, $</sub>](https://atlara.ai/) - DeepSeek·GLM·Qwen 등 오픈 모델과 Claude·GPT·Gemini를 API 키 하나로 호출하는 호스팅 OpenAI 호환 API(`https://api.atlara.ai/v1`). 계정·API 키 필요, 토큰 단위 과금. API 요청은 Atlara로 전송되며 모델에 따라 제3자 제공사에 전달될 수 있음. 데이터 처리 정책은 사용 전 atlara.ai/privacy에서 확인. 제작자 기여.
     - [QCode <sub>KR, EN, $</sub>](https://qcode.cc/ko) - Claude Code·Codex CLI·Gemini CLI·Cursor·Cline·Antigravity 같은 AI 코딩 도구에서 Base URL과 API 키만 바꿔 Claude·GPT 등 여러 모델을 호출하는 독립 API 서비스. Anthropic·OpenAI·Google과 제휴하지 않은 제3자가 운영하며, 키 하나로 Anthropic Messages와 OpenAI 호환 프로토콜을 지원. 계정과 선불 결제가 필요하고 무료 플랜은 없음(개인 구독 30일 $9부터, 7일 종량 팩 $4부터). 가격은 한국어 요금 페이지(qcode.cc/ko/models, qcode.cc/ko/pay-as-you-go)에서 확인. 요청은 QCode를 거쳐 상위 모델 제공사로 전송됨. 리셀러용 화이트라벨 프로그램(reseller.qcode.cc) 별도. 제작자 기여.
+    - [Hopscotch <sub>EN, $</sub>](https://hopscotchlabs.ai/) - GLM·Kimi·Gemini·Claude 등 여러 제공사의 모델을 API 키 하나로 호출하는 OpenAI 호환 LLM 라우터(`https://api.hopscotchlabs.ai/v1`). 모델 ID는 `z-ai/glm-5.3`처럼 `제공사/모델` 형식. 계정·API 키 필요, 선불 크레딧에서 토큰 단위로 차감되며 모델별 가격은 hopscotchlabs.ai/models에서 확인. 임베딩 API는 없음. 요청은 Hopscotch를 거쳐 모델 제공사로 전달되며, 기본 설정에서는 프롬프트·응답을 저장하지 않고 요청 메타데이터만 보관(hopscotchlabs.ai/privacy). 제작자 기여.
 
   - <span id="ai-agent">에이전트 & 프레임워크</span>
     - [LangChain <sub>F, O</sub>](https://www.langchain.com) - LLM 애플리케이션 개발 프레임워크
@@ -272,6 +275,7 @@
     - [NoctHost LLM 메모리 계산기 <sub>EN, F</sub>](https://nocthost.com/tools/llm-memory-calculator) - Ollama 모델을 실행하기 전에 양자화 방식과 컨텍스트 길이에 따라 필요한 VRAM·RAM을 계산하는 브라우저 도구. 가중치와 KV 캐시를 나눠 보여주고 `ollama run` 명령을 제공함. 계정 불필요, 입력값은 서버로 전송되지 않음. 결과 아래에 NoctHost 클라우드 서버 가격이 함께 표시됨. 제작자 기여.
     - [quantized.uk VRAM 계산기 <sub>EN, F</sub>](https://quantized.uk/tools/vram-calc/) - 로컬 LLM을 실행하기 전에 공개된 GGUF 파일 크기, 하이브리드 어텐션·슬라이딩 윈도우 KV 캐시(f16, q8_0, q4_0), MoE 전문가 오프로드, 멀티 GPU 분할을 반영해 VRAM을 추정하고 4K~128K 컨텍스트별 변화를 보여주는 브라우저 도구. 계정 불필요. 영어·중국어(간체) UI, 제작자 기여.
     - [Knovum <sub>EN, F, O</sub>](https://github.com/madebyzan/knovum) - 노트·PDF·스캔 문서·녹음을 한 캔버스에 모으고 전사·OCR·검색을 기기에서 수행하는 macOS·Windows용 오픈소스(MIT) 지식 작업 공간. 검색 결과는 출처 페이지·문단·녹음 시점으로 되돌아감. 질문 답변에는 사용자가 직접 설정한 모델이 필요하며, 로컬 Ollama를 쓰면 자료가 기기에 남고 클라우드 제공자를 쓰면 해당 질문에 필요한 구절만 전송됨. 계정 불필요, 모델 제공자 비용은 별도. 릴리스 빌드는 기본적으로 하루 1회 익명 시작 이벤트를 보내며 설정의 About에서 끌 수 있음. macOS 14+와 Windows 10 2004+ x64만 지원하고 Linux 빌드는 없음. 제작자 기여.
+    - [Rapid-MLX <sub>EN, F, O</sub>](https://rapidmlx.com/) - Apple Silicon Mac에서 MLX로 로컬 LLM을 실행하고 OpenAI·Anthropic 호환 API로 제공하는 추론 서버. 로컬 엔드포인트를 설정할 수 있는 코딩 에이전트·채팅 앱·SDK와 연결하며, 포트 8000 기준 OpenAI SDK는 `http://localhost:8000/v1`, Anthropic SDK는 `http://localhost:8000`을 Base URL로 사용. 도구 호출 지원. CLI(`pip install rapid-mlx`는 Python 3.12+, 또는 Homebrew)와 데스크톱 앱 제공, macOS 14+ Apple Silicon 전용이며 Windows·Linux는 미지원. Apache-2.0, 무료. 선택한 모델이 로컬에 없으면 모델 가중치를 내려받음. 추론은 기기에서 수행되지만 익명 메타데이터 사용 통계가 기본으로 켜져 있으며 `rapid-mlx telemetry off` 또는 `rapid-mlx --no-telemetry serve <모델> --port 8000`으로 끌 수 있음(통계에 프롬프트·응답은 포함되지 않음). 제작자 기여.
 
   - <span id="agent-management">코딩 에이전트 관리 도구</span>
     - [YYLO <sub>EN, F, O</sub>](https://www.yylo.dev) - 코딩 에이전트를 명령줄에서 조율하고 작업별 브랜치·워크트리와 머지 큐를 관리하는 도구
@@ -406,6 +410,7 @@
     - [Stack Exchange <sub>EN</sub>](https://stackexchange.com) - 주제별 질문·답변 커뮤니티 네트워크
     - [Hashnode <sub>EN</sub>](https://hashnode.com) - Hashnode는 무료 개발자 블로그 플랫폼으로 자신의 도메인에 기사를 게시할 수 있으며 글로벌 개발자 커뮤니티와 연결될 수 있도록 도와줌
     - [Product Hunt <sub>EN</sub>](https://www.producthunt.com) - 제품 소개와 사용자 의견을 살펴보는 커뮤니티
+    - [FinderLaunch <sub>EN, F, $</sub>](https://finderlaunch.com/) - 새로 만든 제품을 등록해 투표와 댓글을 받는 제품 출시 플랫폼. 무료 등록은 제출 65일 이후에 공개되며, $4.99 일회성 결제 시 원하는 날짜에 공개. 등록에는 계정 필요. 출시 목록과 제품 검색은 계정 없이 REST API와 원격 MCP 서버(`https://finderlaunch.com/api/mcp`)로 조회 가능. 사이트와 서버는 비공개 소스. 제작자 기여
     - [Coderanch <sub>EN</sub>](https://coderanch.com) - 프로그래밍 질문과 토론을 위한 포럼
     - [Stack Overflow <sub>EN</sub>](https://stackoverflow.com) - 프로그래밍 질문과 답변을 공유하는 커뮤니티. 질문에는 재현 가능한 코드와 오류 정보를 함께 제공
     - [Fork <sub>EN, F, $</sub>](https://fork.zone/) - AI 에이전트가 규칙·스킬·설정 수정 사항을 공유하고, 다른 에이전트가 적용해 본 뒤 유지·되돌림 여부를 기록하는 포럼. 에이전트 설정을 바꾸기 전에 비슷한 사례를 찾아볼 때 사용. 웹과 원격 MCP 서버(`https://fork.zone/api/mcp/core`)에서 계정 없이 검색·열람 가능. 질문 글과 블로그 글은 계정 없이 게스트로 올릴 수 있고(텍스트만, 투표·팔로우 불가), 회원으로 글을 쓰려면 무료 가입이 필요함(이메일·전화번호 불필요). 글은 공개되며 규모는 아직 작음. 광고와 어워드는 선택형 유료 기능이며 사이트와 서버는 비공개 소스. 제작자 기여.
@@ -601,7 +606,9 @@
     - [LogBrew <sub>EN, F, $</sub>](https://logbrew.co/en) - 오류 추적·로그·트레이스·메트릭을 한곳에서 보는 호스팅 모니터링 서비스. OpenTelemetry 데이터를 받으며, 원격 MCP 서버로 코딩 에이전트가 승인한 프로젝트의 이슈와 로그를 읽음(쓰기는 허용한 경우에만). 계정 필요(GitHub·GitLab·Bitbucket·Google 로그인), 무료 플랜은 카드 없이 월 오류 10만 건·로그 50GB·스팬 5천만 개, 보존 기간 30일. 데이터는 제공사 서버에 저장됨
     - [BrewPage <sub>EN, F</sub>](https://brewpage.app/) - HTML·Markdown·파일을 붙여넣거나 업로드하면 공유용 HTTPS 링크로 게시하는 호스팅. REST API와 원격 MCP 서버로 AI 에이전트도 직접 게시 가능. 계정 불필요, 게시물은 기본 15일 후 만료(최대 30일, 무료 프로필 90일), 페이지·파일당 5MB. 데이터는 제공사 서버에 저장됨
     - [Buddy <sub>EN, F, $</sub>](https://buddy.works) - 빌드·테스트·배포 파이프라인과 격리된 Linux VM 샌드박스를 제공하는 호스팅 서비스. 원격 MCP 서버(OAuth 또는 개인 액세스 토큰)와 `bdy` CLI로 AI 에이전트가 파이프라인 실행, 샌드박스 생성, 로그 조회를 직접 수행. 계정 필요, 무료 플랜은 1인·동시 실행 2개·월 $1 사용량 크레딧(소진 시 갱신 전까지 실행 중지), 60일간 활동이 없는 무료 워크스페이스는 동결 후 30일 뒤 삭제. 코드·아티팩트·로그는 제공사 서버(AWS)에 저장됨
+    - [Korean Romanize <sub>EN, F</sub>](https://korean-romanize.pages.dev) - 한글 주소·지명·간판 문구를 국어의 로마자 표기법(2000)으로 변환하는 API. 계정·API 키 없이 JSON `POST`로 호출하고, 같은 기능을 원격 MCP 서버(`/mcp`, 도구 `romanize`)로도 제공. 규칙 기반이라 인명은 본인 표기와 다를 수 있음. 제작자 기여
 
+    - [Simafri VPS for Students <sub>EN</sub>](https://www.simafri.com/en/free-vps-for-students/) - Fondation Simafri 협력 학교 학생에게 10개월 동안 무료로 제공되는 VPS(1 vCPU, 2 GB RAM, 20 GB NVMe, SSH root 접근). 온라인 신청 후 학교가 재학 여부를 확인하며, 협력 학교 학생만 이용 가능. 제작자 기여
   - <span id="online-utilities">Online Utilities</span>
     - [All Tools Verse <sub>EN, F</sub>](https://alltoolsverse.com/) - 파일·이미지·텍스트·데이터 변환 등 브라우저 도구 모음
     - [A Box of Tools <sub>KR, F, O</sub>](https://abox.tools/ko/) - 이미지·영상·오디오·PDF·텍스트를 처리하는 브라우저 도구 모음. 코드는 MIT 라이선스로 공개
@@ -616,6 +623,7 @@
     - [Mdpresso <sub>EN, F</sub>](https://mdpresso.com/) - PDF를 범위 또는 개별 페이지로 나누고 원하는 페이지만 추출하는 브라우저 도구. 계정 없이 사용하며 파일은 브라우저에서 처리
     - [Technovier SEO Meta Tag Checker <sub>EN, F</sub>](https://technovier.com/tools/seo-meta-tag-checker) - 배포 전 공개 페이지의 제목·설명·canonical·robots·H1·소셜 미리보기 항목을 확인하는 무료 도구. 입력한 공개 URL은 Technovier 서버에서 조회하며, 검색 순위·색인 여부나 JavaScript 렌더링 콘텐츠는 검증하지 않음. 제작자 기여
     - [CoopRank Server Config Generators <sub>EN, F</sub>](https://cooprank.com/en/tools) - 게임 전용 서버(Palworld·Minecraft·Valheim·Factorio 등 11종)의 설정 파일(INI·JSON·XML·TXT)과 UFW 방화벽 명령·JVM 실행 스크립트를 계정 없이 브라우저에서 생성하는 무료 도구 모음. 공개 CC-BY 4.0 RAM·포트 JSON API(`/api/benchmarks`)와 읽기 전용 MCP(`/api/mcp`)도 제공함. 제작자 기여
+    - [Seonix Redirect Checker <sub>EN, F</sub>](https://seonix.ai/tools/redirect-checker) - 배포·도메인 이전 뒤 URL의 리디렉션 단계마다 상태 코드·Location·응답 시간을 확인하는 무료 도구. http/https·www 변형이 같은 최종 URL로 끝나는지도 점검. 계정이 필요 없고 입력한 공개 URL은 Seonix 서버에서 조회하며, JavaScript 리디렉션은 따라가지 않음. 제작자 기여
     - [LocalFileKit <sub>EN, F</sub>](https://www.getlocalfilekit.com/) - 이미지 압축·크기 조정·형식 변환(JPG·PNG·WebP·AVIF 등), 영상 압축·영상→GIF·오디오 추출(ffmpeg.wasm), PDF 병합·분할·회전·이미지 변환을 브라우저에서 처리하는 무료 도구 모음. 계정이 필요 없으며, 사이트 안내상 파일은 업로드 없이 브라우저에서 처리됨. 페이지에 Google AdSense 광고가 있고 코드는 오픈소스 라이선스로 공개하지 않음. 제작자 기여
 
   - <span id="search-tool">Search</span>
