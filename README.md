@@ -255,6 +255,7 @@
     - [QCode <sub>KR, EN, $</sub>](https://qcode.cc/ko) - Claude Code·Codex CLI·Gemini CLI·Cursor·Cline·Antigravity 같은 AI 코딩 도구에서 Base URL과 API 키만 바꿔 Claude·GPT 등 여러 모델을 호출하는 독립 API 서비스. Anthropic·OpenAI·Google과 제휴하지 않은 제3자가 운영하며, 키 하나로 Anthropic Messages와 OpenAI 호환 프로토콜을 지원. 계정과 선불 결제가 필요하고 무료 플랜은 없음(개인 구독 30일 $9부터, 7일 종량 팩 $4부터). 가격은 한국어 요금 페이지(qcode.cc/ko/models, qcode.cc/ko/pay-as-you-go)에서 확인. 요청은 QCode를 거쳐 상위 모델 제공사로 전송됨. 리셀러용 화이트라벨 프로그램(reseller.qcode.cc) 별도. 제작자 기여.
     - [Hopscotch <sub>EN, $</sub>](https://hopscotchlabs.ai/) - GLM·Kimi·Gemini·Claude 등 여러 제공사의 모델을 API 키 하나로 호출하는 OpenAI 호환 LLM 라우터(`https://api.hopscotchlabs.ai/v1`). 모델 ID는 `z-ai/glm-5.3`처럼 `제공사/모델` 형식. 계정·API 키 필요, 선불 크레딧에서 토큰 단위로 차감되며 모델별 가격은 hopscotchlabs.ai/models에서 확인. 임베딩 API는 없음. 요청은 Hopscotch를 거쳐 모델 제공사로 전달되며, 기본 설정에서는 프롬프트·응답을 저장하지 않고 요청 메타데이터만 보관(hopscotchlabs.ai/privacy). 제작자 기여.
 
+    - [Agentik <sub>EN, F, $</sub>](https://www.agentik.cc) - Claude·ChatGPT·Codex·Cursor 같은 에이전트가 MCP 연결 하나(또는 REST)로 제3자 제공사의 도구(웹 검색, 페이지 읽기, SEO, 공개 데이터, 이미지·영상 생성 등)를 찾고, 실행 전에 입력 스키마와 가격을 확인한 뒤 호출하는 호스팅 서비스. 도구 탐색·조회는 공개. 실행은 인증된 워크스페이스가 필요하며, 가격 0인 무료 도구는 충전하지 않은 워크스페이스에서도 일일 허용량 안에서 실행 가능하고, 선불 잔액은 유료 도구에만 필요(호출은 제공사 가격, 충전 시 플랫폼 수수료). 요청은 Agentik과 선택한 제공사로 전송됨. 서비스 본체는 비공개 소스이며 SDK·CLI·플러그인은 MIT. 제작자 기여.
   - <span id="ai-agent">에이전트 & 프레임워크</span>
     - [LangChain <sub>F, O</sub>](https://www.langchain.com) - LLM 애플리케이션 개발 프레임워크
     - [LangGraph <sub>F, O</sub>](https://www.langchain.com/langgraph) - 그래프 기반 AI 에이전트 워크플로우 구축 도구
