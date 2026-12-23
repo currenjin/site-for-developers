@@ -210,7 +210,7 @@
     - [Archcore <sub>EN, F, O</sub>](https://github.com/archcore-ai/archcore) - 스펙, 아키텍처, 결정(ADR), 규칙, 계획을 저장소의 `.archcore/`에 Git으로 관리하고 CLI·MCP 서버·플러그인으로 AI 코딩 에이전트에 프로젝트 컨텍스트를 제공. CLI는 끌 수 없는 자동 업데이트를 하며(쓰기 권한이 없는 경로에 설치하면 멈춤), 설치·업데이트 통계를 전송(`DO_NOT_TRACK=1`로 해제)
     - [AI-Driven Dev <sub>EN, F, O</sub>](https://github.com/ai-driven-dev/framework) - Claude Code, Cursor, Codex 등에서 스펙 작성부터 계획·구현·리뷰·드래프트 PR까지의 개발 흐름을 표준화하는 MIT 프레임워크. 설치되는 구성은 도구마다 다르며, 각 도구의 계정과 모델 비용은 별도.
     - [a7S Builder <sub>KR, EN, F, O</sub>](https://builder.a7s.ai/ko/) - Codex·Claude Code·Orca·Antigravity 같은 코딩 에이전트와 함께 Cloudflare Workers·D1·R2·`cf` CLI 기반 풀스택 AI 제품과 SaaS를 생성하는 MIT 오픈소스 스타터·생성기. 공식 사이트의 3가지 인터랙티브 데모와 오픈소스 코드·로컬 프리뷰(`pnpm dev`)는 계정·결제 없이 무료(MIT)이나, 실제 배포와 운영 시 사용하는 코딩 에이전트·외부 AI 모델 API·Cloudflare 유료 한도·선택적 결제 게이트웨이(Stripe·Dodo Payments·Waffo)·선택적 분석(A7s.ai) 비용과 계정은 별도. Node.js 24+ 및 pnpm 필요. 제작자 기여.
-    - [traceroot <sub>EN, F, $</sub>](https://github.com/traceroot-ai/traceroot) - AI 에이전트의 모델 호출·도구 호출을 OpenTelemetry 기반 트레이스로 기록하고, 모델이 판정하는 디텍터로 프로덕션에서 실패한 실행을 표시하며, 데이터셋으로 평가를 실행하는 플랫폼. 코어는 Apache-2.0이고 `ee/` 디렉터리는 별도 엔터프라이즈 라이선스. Docker로 셀프호스팅하거나 계정이 필요한 traceroot Cloud(무료 플랜과 유료 플랜, 트레이스가 traceroot로 전송됨) 사용
+    - [traceroot <sub>EN, F, $</sub>](https://github.com/traceroot-ai/traceroot) - AI 에이전트의 모델 호출·도구 호출을 OpenTelemetry 기반 트레이스로 기록하고, 모델이 판정하는 디텍터로 프로덕션에서 실패한 실행을 표시하며, 데이터셋으로 평가를 실행하는 플랫폼. 코어는 Apache-2.0이고 `ee/` 디렉터리는 별도 엔터프라이즈 라이선스. Docker로 셀프호스팅하거나 계정과 프로젝트 API 키가 필요한 traceroot Cloud(무료 플랜과 유료 플랜, 트레이스가 traceroot로 전송됨) 사용. traceroot 관계자가 등록한 항목
 
   - <span id="ai-design-tools">디자인 도구</span>
     - [Canva AI <sub>F, $</sub>](https://www.canva.com/ai-image-generator/) - AI 이미지 생성 및 디자인 도구
