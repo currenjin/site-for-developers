@@ -607,6 +607,7 @@
     - [Buddy <sub>EN, F, $</sub>](https://buddy.works) - 빌드·테스트·배포 파이프라인과 격리된 Linux VM 샌드박스를 제공하는 호스팅 서비스. 원격 MCP 서버(OAuth 또는 개인 액세스 토큰)와 `bdy` CLI로 AI 에이전트가 파이프라인 실행, 샌드박스 생성, 로그 조회를 직접 수행. 계정 필요, 무료 플랜은 1인·동시 실행 2개·월 $1 사용량 크레딧(소진 시 갱신 전까지 실행 중지), 60일간 활동이 없는 무료 워크스페이스는 동결 후 30일 뒤 삭제. 코드·아티팩트·로그는 제공사 서버(AWS)에 저장됨
     - [Korean Romanize <sub>EN, F</sub>](https://korean-romanize.pages.dev) - 한글 주소·지명·간판 문구를 국어의 로마자 표기법(2000)으로 변환하는 API. 계정·API 키 없이 JSON `POST`로 호출하고, 같은 기능을 원격 MCP 서버(`/mcp`, 도구 `romanize`)로도 제공. 규칙 기반이라 인명은 본인 표기와 다를 수 있음. 제작자 기여
 
+    - [Autotouch AI <sub>EN, $</sub>](https://www.autotouch.ai/docs/api) - B2B 리드·기업 데이터 관리, Research Tables, 업무용 이메일·휴대폰 번호 보강, 멀티채널 아웃리치 시퀀스 및 웹훅을 제공하는 REST API. OAuth 기반 원격 MCP 서버([autotouch-mcp](https://github.com/Autotouch-AI/autotouch-mcp))로 Claude·ChatGPT·코딩 에이전트에서도 연동 가능. 계정과 API 키(또는 MCP OAuth) 필요, 유료 서비스(가입 시 50 무료 크레딧 제공, 홈페이지에서 회원가입 없이 인터랙티브 데모 체험 가능). 데이터는 제공사 서버에서 처리되므로 민감 정보 전송 전 정책 확인. 제작자 측 기여
   - <span id="online-utilities">Online Utilities</span>
     - [All Tools Verse <sub>EN, F</sub>](https://alltoolsverse.com/) - 파일·이미지·텍스트·데이터 변환 등 브라우저 도구 모음
     - [A Box of Tools <sub>KR, F, O</sub>](https://abox.tools/ko/) - 이미지·영상·오디오·PDF·텍스트를 처리하는 브라우저 도구 모음. 코드는 MIT 라이선스로 공개
