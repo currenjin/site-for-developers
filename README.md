@@ -217,6 +217,7 @@
     - [Galileo AI <sub>$</sub>](https://www.usegalileo.ai) - 텍스트 입력을 활용한 UI 디자인 생성 도구
     - [Kite <sub>EN, F, $</sub>](https://kite.new) - Claude·ChatGPT·Cursor·Codex 같은 AI 에이전트가 원격 MCP 서버로 팀과 같은 파일에 편집 가능한 레이어(프레임, 텍스트, 컴포넌트, 오토 레이아웃)를 그리는 디자인 도구. 프레임을 HTML·React·Tailwind로 복사 가능. 계정 필요, 무료 플랜은 파일 3개·에이전트 작업 하루 100회 제한
     - [Locofy <sub>F, $</sub>](https://www.locofy.ai) - 디자인을 프론트엔드 코드로 변환하는 AI 도구
+    - [MakersMCP <sub>KR, F, $, O</sub>](https://makersmcp.com/ko/) - Claude Code·Cursor·Codex 같은 AI 에이전트가 웹사이트 주소나 영상 파일을 받아 브랜드 키트, 폰트, 스크린샷, 데모 영상, 출시 영상, 자막을 만들고, 영상을 플랫폼별 비율로 바꾸고, 음악·내레이션을 영상 길이에 맞추고, 지정한 시점에 클릭·타이핑 효과음을 넣는 MIT 오픈소스 MCP 서버. 앱이나 웹 서비스의 출시용 이미지·영상을 준비할 때 사용. 내 컴퓨터에서 npx로 실행하면 계정·키 없이 무료이며 Node.js 22 이상, 키트에 따라 Chrome 계열 브라우저와 ffmpeg 필요. 호스팅 서버는 계정이 필요하고 무료 계정은 하루 작업 25개, 유료 Pro 별도. 제작자 기여.
 
   - <span id="conversational-ai">대화형 AI</span>
     - [ChatGPT <sub>F, $</sub>](https://chatgpt.com/) - OpenAI의 대화형 AI로 프로그래밍부터 일반 질문까지 다양한 작업 지원
