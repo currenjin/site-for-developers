@@ -465,6 +465,7 @@
     - [코딩도장 <sub>KR</sub>](https://codingdojang.com) - 프로그래밍 문제풀이를 통해서 코딩 실력을 수련
     - [LeetCode <sub>EN, $</sub>](https://leetcode.com/) - 알고리즘 문제 풀이와 기술 면접 대비를 위한 연습 플랫폼
     - [solved.ac <sub>KR</sub>](https://solved.ac) - 알고리즘 문제해결 학습의 이정표 Baekjoon Online Judge 문제들의 난이도 및 티어 정보를 제공하는 사이트
+    - [Aethel <sub>EN, F, $</sub>](https://aethel.pro/practice) - 직무·레벨별 기술 면접 답변 연습. 기본 확인은 브라우저에서 실행하고, 선택형 AI 피드백은 질문과 답변을 외부로 전송함. 연습은 무료이며 계정 불필요.
 
 - <span id="blog">블로그 📚</span>
   - <span id="team-blog">팀 블로그</span>
