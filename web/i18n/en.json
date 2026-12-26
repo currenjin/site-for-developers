@@ -1,4 +1,5 @@
 {
+  "LLM API 예산을 짤 때 입력 토큰을 일반 입력·캐시 읽기·캐시 쓰기로 나눠 출력 비용과 합산한다. 요청마다 캐시를 다시 쓸 때 비용이 늘어나는지도 비교할 수 있다. 단가는 직접 입력하며 캐시 보관료는 제외한다. 가입이나 API 키가 필요 없다. 제작자 기여.": "Estimate LLM API costs by splitting input tokens into uncached input, cache reads and cache writes, then adding output costs. Compare a reused prefix with one rewritten on every request. Enter your own rates. Cache storage fees are excluded. No account or API key required. Submitted by the maker.",
   "추천": "Recommended",
   "인코딩·변환 등 작은 개발 작업을 한곳에서 찾을 때 추천. 자체 호스팅 안내가 있으나 개별 도구의 실행·데이터 전송은 미검증 (문서 확인: 2026-11-06)": "Recommended for finding small development utilities such as encoding and conversion in one place. Self-hosting is documented; individual tool execution and data transmission have not been tested (documentation reviewed: 2026-11-06)",
   "인프라 무료 플랜 후보를 분야별로 비교할 때 추천. 개별 서비스의 현재 가격·한도는 공식 가격표에서 재확인 필요 (문서 확인: 2026-11-06)": "Recommended as a starting point for comparing infrastructure free-tier options by category. Recheck each service's current pricing and limits on its official pricing page (documentation reviewed: 2026-11-06)",
