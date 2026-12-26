@@ -741,6 +741,7 @@
       - [online gdb](https://www.onlinegdb.com) - 온라인 컴파일러 및 디버거 도구
       - [OnlineCompiler.io <sub>EN, F, $</sub>](https://onlinecompiler.io/online-compiler) - 46개 언어를 지원하는 온라인 컴파일러. 브라우저 편집기에 입력한 코드는 OnlineCompiler.io 서버의 샌드박스에서 실행되며, 편집기는 계정 없이 쓸 수 있고 표준 입력을 지원함. 코드 실행과 테스트 케이스 채점용 REST API는 API 키가 필요하며 무료 플랜이 있음
       - [MacMD Viewer <sub>EN, $</sub>](https://macmdviewer.com) - README·문서·코딩 에이전트가 작성한 계획 파일 같은 로컬 Markdown 파일을 읽기 위한 macOS 14 이상용 읽기 전용 뷰어. Finder 빠른 보기(Quick Look), Mermaid 다이어그램, 코드 구문 강조, 파일 변경 시 자동 새로고침, PDF 내보내기 지원. 편집 기능은 없으며 19.99달러 일회성 구매
+      - [Markdific <sub>EN, F, $</sub>](https://markdific.com/) - README·기술 문서 같은 로컬 Markdown 파일을 읽고 편집하는 macOS·Windows·Linux용 데스크톱 앱. 서식 화면 편집(WYSIWYG), 원본·미리보기 분할 화면, Mermaid·LaTeX 렌더링, PDF·Word·HTML 내보내기 지원. 읽기는 계속 무료, 편집·저장·내보내기는 14일 체험 후 일회성 구매
 
   - <span id="other-tool">Other</span>
     - [EnvBridge <sub>EN, F, O</sub>](https://github.com/uniqueopensource/envbridge#quick-start) - Colab, Kaggle, Jupyter, VS Code 사이에서 저장된 Python 노트북을 옮길 때 셀을 실행하지 않고 새 노트북과 셀별 변경 보고서를 만드는 도구. 데이터셋은 따로 옮기고 동적으로 계산되는 경로는 직접 확인해야 함. 제작자 기여
