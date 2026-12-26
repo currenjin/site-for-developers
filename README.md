@@ -652,6 +652,7 @@
     - [GitDiagram](https://gitdiagram.com/) - Git Repository 내 파일을 Diagram으로 시각화해주는 도구
     - Git 브랜치 실습은 [학습](#study)의 Learn Git Branching 참고
     - [LGTM Gifs](https://www.lgtmgifs.com/) - Git Commit LGTM GIF 모음
+    - [buymeatokens <sub>EN, F, O</sub>](https://buymeatokens.com) - 오픈소스 메인테이너의 AI 코딩 도구 비용을 사용자가 후원할 수 있는 후원 페이지와 README 배지. GitHub로 로그인해 페이지를 만들고 본인의 Stripe 또는 PayPal을 연결하며, 후원금은 본인 계정으로 바로 들어감. 서비스 수수료 0%(결제사 수수료 별도). 금액은 토큰으로 표시(1달러 = 1M)하지만 받는 것은 돈이며 API 크레딧이 아님. AGPL-3.0, 사이트는 영어만 지원. 한국에서는 Stripe를 쓸 수 없고 PayPal은 한국 계정 간 결제가 안 되어 해외 후원만 받을 수 있음. 제작자 기여.
 
   - <span id="no-code">No Code</span>
     - [Bubble](https://bubble.io) - 노코드 툴 Bubble
