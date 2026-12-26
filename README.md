@@ -674,6 +674,7 @@
     - [Formatter](https://formatter.org/json-formatter) - CSS/JSON/HTML 포맷 도구
     - [Jsonformatter](https://jsonformatter.curiousconcept.com) - JSON 포맷 도구
     - [Online JSON Formatter <sub>EN, F</sub>](https://onlinejsonhub.com/) - JSON 포맷·검증과 흔한 오류(작은따옴표, 후행 쉼표, 주석, True/None) 자동 수정, CSV·YAML·TypeScript 등으로 변환. 계정 없이 무료이며 변환은 브라우저에서 처리됨(공유 링크는 데이터를 URL에 담음). 제작자 기여
+    - [MarkupSprig <sub>EN, F</sub>](https://markupsprig.com/) - XML만 제공하는 구형 API 응답이나 내보내기 파일을 JSON으로 바꿔 읽을 때 쓰는 브라우저 도구. 속성은 `@` 접두사, 텍스트는 문자열로 유지해 `001240.50` 같은 값의 0이 사라지지 않으며 변환 규칙을 페이지에 공개함. 반복 레코드를 CSV로 바꾸는 별도 페이지가 있음. 1,000,000자까지 입력 가능하고 DTD·혼합 콘텐츠는 거부함. 계정 없이 무료이고 변환은 브라우저에서 처리하며, 방문 통계(PostHog 계열)가 있음. 제작자 기여
 
   - <span id="regex">정규 표현식</span>
     - [Regex101](https://regex101.com) - 온라인 정규 표현식 학습 및 테스트
