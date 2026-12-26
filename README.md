@@ -211,6 +211,7 @@
     - [AI-Driven Dev <sub>EN, F, O</sub>](https://github.com/ai-driven-dev/framework) - Claude Code, Cursor, Codex 등에서 스펙 작성부터 계획·구현·리뷰·드래프트 PR까지의 개발 흐름을 표준화하는 MIT 프레임워크. 설치되는 구성은 도구마다 다르며, 각 도구의 계정과 모델 비용은 별도.
     - [a7S Builder <sub>KR, EN, F, O</sub>](https://builder.a7s.ai/ko/) - Codex·Claude Code·Orca·Antigravity 같은 코딩 에이전트와 함께 Cloudflare Workers·D1·R2·`cf` CLI 기반 풀스택 AI 제품과 SaaS를 생성하는 MIT 오픈소스 스타터·생성기. 공식 사이트의 3가지 인터랙티브 데모와 오픈소스 코드·로컬 프리뷰(`pnpm dev`)는 계정·결제 없이 무료(MIT)이나, 실제 배포와 운영 시 사용하는 코딩 에이전트·외부 AI 모델 API·Cloudflare 유료 한도·선택적 결제 게이트웨이(Stripe·Dodo Payments·Waffo)·선택적 분석(A7s.ai) 비용과 계정은 별도. Node.js 24+ 및 pnpm 필요. 제작자 기여.
 
+    - [Imagera Code <sub>EN, $</sub>](https://imagera.ai/code) - 터미널에서 실행하는 AI 코딩 에이전트. 프로젝트 코드를 읽고 수정하며 명령과 테스트를 실행하고, 한 구독으로 Claude·GPT·Gemini 등 여러 제공사의 코딩 모델 사용. 주간 사용 한도가 있으며 한도 초과 추가 사용은 크레딧 과금, 월 $20부터. Imagera 계정 필요
   - <span id="ai-design-tools">디자인 도구</span>
     - [Canva AI <sub>F, $</sub>](https://www.canva.com/ai-image-generator/) - AI 이미지 생성 및 디자인 도구
     - [Figma AI <sub>$</sub>](https://www.figma.com/ai/) - Figma의 AI 기반 디자인 도구
