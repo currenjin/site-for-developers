@@ -629,6 +629,7 @@
     - [Seonix Redirect Checker <sub>EN, F</sub>](https://seonix.ai/tools/redirect-checker) - 배포·도메인 이전 뒤 URL의 리디렉션 단계마다 상태 코드·Location·응답 시간을 확인하는 무료 도구. http/https·www 변형이 같은 최종 URL로 끝나는지도 점검. 계정이 필요 없고 입력한 공개 URL은 Seonix 서버에서 조회하며, JavaScript 리디렉션은 따라가지 않음. 제작자 기여
     - [LocalFileKit <sub>EN, F</sub>](https://www.getlocalfilekit.com/) - 이미지 압축·크기 조정·형식 변환(JPG·PNG·WebP·AVIF 등), 영상 압축·영상→GIF·오디오 추출(ffmpeg.wasm), PDF 병합·분할·회전·이미지 변환을 브라우저에서 처리하는 무료 도구 모음. 계정이 필요 없으며, 사이트 안내상 파일은 업로드 없이 브라우저에서 처리됨. 페이지에 Google AdSense 광고가 있고 코드는 오픈소스 라이선스로 공개하지 않음. 제작자 기여
 
+    - [Tinymast <sub>EN, F, $</sub>](https://tinymast.com/) - PDF 압축·병합·변환과 이미지 자르기·크기 조절을 제공하는 온라인 도구 모음. 파일을 업로드해 처리하며 원본과 결과물은 기본 24시간 안에 삭제됨. 영어·힌디어·인도네시아어·베트남어 페이지 제공, 일부 기능은 유료. 제작자 기여
   - <span id="search-tool">Search</span>
     - [Google](https://www.google.com/) - 검색 엔진
     - [DuckDuckGo](https://duckduckgo.com/) - 개인정보 보호 검색 엔진
