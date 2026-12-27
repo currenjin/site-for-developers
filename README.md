@@ -612,6 +612,7 @@
     - [Korean Romanize <sub>EN, F</sub>](https://korean-romanize.pages.dev) - 한글 주소·지명·간판 문구를 국어의 로마자 표기법(2000)으로 변환하는 API. 계정·API 키 없이 JSON `POST`로 호출하고, 같은 기능을 원격 MCP 서버(`/mcp`, 도구 `romanize`)로도 제공. 규칙 기반이라 인명은 본인 표기와 다를 수 있음. 제작자 기여
 
     - [Simafri VPS for Students <sub>EN</sub>](https://www.simafri.com/en/free-vps-for-students/) - Fondation Simafri 협력 학교 학생에게 10개월 동안 무료로 제공되는 VPS(1 vCPU, 2 GB RAM, 20 GB NVMe, SSH root 접근). 온라인 신청 후 학교가 재학 여부를 확인하며, 협력 학교 학생만 이용 가능. 제작자 기여
+    - [Zipline <sub>EN, F, $</sub>](https://zipline.fast) - GitHub Actions 작업을 실행하는 호스팅 Linux x86-64 러너(2~64 vCPU). 워크플로의 `runs-on` 라벨을 바꿔 사용하고, 작업마다 새 가상 머신을 만들어 작업이 끝나면 삭제함. GitHub 계정 로그인과 저장소 접근 승인 필요. 월 12,000 vCPU분 무료, 이후 vCPU분당 $0.001(밀리초 단위 과금). macOS·Windows·Arm·GPU 작업은 지원하지 않음. 작업은 제공사 서버에서 실행되고 Actions 캐시도 제공사 서버에 저장됨(기본 7일간 읽지 않은 항목은 삭제). 제작자 기여
   - <span id="online-utilities">Online Utilities</span>
     - [All Tools Verse <sub>EN, F</sub>](https://alltoolsverse.com/) - 파일·이미지·텍스트·데이터 변환 등 브라우저 도구 모음
     - [A Box of Tools <sub>KR, F, O</sub>](https://abox.tools/ko/) - 이미지·영상·오디오·PDF·텍스트를 처리하는 브라우저 도구 모음. 코드는 MIT 라이선스로 공개
