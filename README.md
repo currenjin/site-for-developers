@@ -612,7 +612,7 @@
     - [Korean Romanize <sub>EN, F</sub>](https://korean-romanize.pages.dev) - 한글 주소·지명·간판 문구를 국어의 로마자 표기법(2000)으로 변환하는 API. 계정·API 키 없이 JSON `POST`로 호출하고, 같은 기능을 원격 MCP 서버(`/mcp`, 도구 `romanize`)로도 제공. 규칙 기반이라 인명은 본인 표기와 다를 수 있음. 제작자 기여
 
     - [Simafri VPS for Students <sub>EN</sub>](https://www.simafri.com/en/free-vps-for-students/) - Fondation Simafri 협력 학교 학생에게 10개월 동안 무료로 제공되는 VPS(1 vCPU, 2 GB RAM, 20 GB NVMe, SSH root 접근). 온라인 신청 후 학교가 재학 여부를 확인하며, 협력 학교 학생만 이용 가능. 제작자 기여
-    - [JustMac.app <sub>EN, $</sub>](https://justmac.app/en/mac-for-students) - 실제 Mac을 하루부터 빌려 브라우저 원격 데스크톱이나 SSH로 사용하는 유료 서비스. Mac이 없는 개발자가 Xcode를 직접 설치해 iOS 앱을 빌드하고 시뮬레이터에서 확인할 때 사용. 계정 필요(만 18세 이상), Mac은 호주에 있으며 작업 파일은 대여 종료 1시간 후 영구 삭제됨. 코드 STUDENT10 입력 시 결제 1회 10% 할인. 제작자 기여
+    - [JustMac.app <sub>EN, $</sub>](https://justmac.app/en/) - 실제 Mac을 하루부터 빌려 브라우저 원격 데스크톱이나 SSH로 사용하는 유료 서비스. Mac이 없는 개발자가 Xcode를 직접 설치해 iOS 앱을 빌드하고 시뮬레이터에서 확인할 때 사용. 계정 필요(만 18세 이상), Mac은 호주에 있으며 작업 파일은 대여 종료 1시간 후 영구 삭제됨. 코드 STUDENT10 입력 시 결제 1회 10% 할인. 제작자 기여
   - <span id="online-utilities">Online Utilities</span>
     - [All Tools Verse <sub>EN, F</sub>](https://alltoolsverse.com/) - 파일·이미지·텍스트·데이터 변환 등 브라우저 도구 모음
     - [A Box of Tools <sub>KR, F, O</sub>](https://abox.tools/ko/) - 이미지·영상·오디오·PDF·텍스트를 처리하는 브라우저 도구 모음. 코드는 MIT 라이선스로 공개
